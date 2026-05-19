@@ -1,0 +1,23 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Office temp
+~$*.docx
+
+# Claude project-specific
+.claude/scheduled_tasks.json
+
+# Local Claude settings
+.claude/settings.local.json
+.claude/projects/
+.claude/commands.log

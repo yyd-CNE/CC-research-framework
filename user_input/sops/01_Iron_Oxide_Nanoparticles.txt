@@ -1,0 +1,546 @@
+University of Oxford Standard Operating Pr
+ocedure
+1.
+Overview
+2
+2.
+Procedure
+2
+2.1.
+Equipment & Location
+2
+2.2.
+PPE Required
+2
+2.3.
+Materials
+2
+2.4.
+Detailed Description of Procedure
+3
+2.5.
+Waste disposal
+4
+2.6.
+Health Surveillance
+4
+2.7.
+Emergency Procedure
+4
+3.
+Risk Assessment Including COSHH Measures
+7
+3.1.
+Hazards Identified
+7
+3.2.
+Persons potentially at risk
+10
+3.3.
+Training Requirements
+10
+3.4.
+Arrangements for monitoring effectiveness of control:
+10
+4.
+Standard Operating Procedure Approval
+11
+5.
+Standard Operating Procedure Training Record
+11
+Overview
+Synthesis of ~
+120nm citrate capped Iron Oxide Nanoparticles (IONPs) via
+ hydrothermal reaction in 50ml Autoclave at 200°C for 10h. 
+Procedure
+Equipment & Location
+Lab
+(10.25)
+Oven
+(10.35)
+Fume hood
+(10.25)
+Balance
+(10.35)
+Sonicator
+(10.25)
+Autoclave
+(10.25)
+Waste
+(10.25)
+PPE Required
+ 
+Lab
+ 
+coat, googles and nitrile gloves 
+must 
+be 
+worn at all time
+s
+. 
+Change nitrile gloves upon contact with powders (during the weighing process) and when in contact with liquid reagents (transferring into autoclave chamber, purification of particles)
+Heat-resistant gauntlet-type gloves worn when removing the autoclave from the oven
+Materials
+25ml
+Ethylene glycol (as solvent)
+0.325g
+anhydrous 
+trisodium citrate
+0.49g
+anhydrous 
+iron (III) chloride
+1.50g
+anhydrous sodium acetat
+e
+0.5ml
+DI water
+15ml
+EtOH
+Detailed 
+Description of Procedure
+Ethylene glycol
+ (25 mL), anhydrous trisodium citrate (0.325 g), anhydrous iron (III) chloride (0.49 g) and anhydrous 
+sodium acetate
+ (1.50 g) 
+are 
+placed in a round bottom flask and sonicated at room temperature for 30 min until fully homogeneous. Deionised water (0.5 mL) 
+is
+ then added into the mixture and further sonicated. The homogenised yellow mixture 
+is
+ then transferred into the inner PTFE lined reactor chamber (50ml capacity, do not fill over 2/3
+ (~33ml)
+) of an autoclave and the lid p
+l
+aced on the chamber without any gaps. The autoclave 
+is
+ closed and placed in the oven at 200
+°C
+ for 10 h
+.
+ 
+Do not, under any circumstances, heat autoclave above 200
+°C
+. The temperature range for the autoclave is 10-200
+°C, exceeding this temperature will 
+likely 
+result in explosion.
+ 
+The autoclave is removed from the oven and left to cool down to 
+room temperature overnight. 
+Do not open cap when autoclave is still hot/warm as pressure inside as this will cause it to explode! 
+(The threaded cap should be able to turn without any force to indicate the pressure inside has subsided
+)
+. 
+The resulted particles 
+are then 
+were washed with H
+2
+O (x2) and EtOH (x3), followed by magnetic collection and an overnight drying under 60
+°C. 
+Autoclave: (10.25)
+(2)
+(2)
+(
+5
+)
+(
+5
+)
+(
+4
+)
+(
+4
+)
+(
+6
+)
+(
+6
+)
+(
+1
+)
+(
+1
+)
+(
+3
+)
+(
+3
+)
+Place all parts of the autoclave on the bench
+ and visually inspect for cracks, pitting, rust, metal creep or excessive wear. Steel shells that are cracked or flawed in any way must be discarded. Worn or distorted Teflon liner should be replaced. 
+Place the 
+lower reactor SS disc
+ 
+(1)
+ 
+inside the autoclave, making sure the tapered cutting faces down
+Fill the reactant solution (as per liners capacity) into the 
+inner PFTE lined reaction chamber
+ 
+(
+2
+)
+ 
+making sure it does not exceed 2/3 of its volume and 
+seal it with the chamber lid
+Make sure that the Teflon lined cap is air-tight to avoid pressure leakage
+Add the filled reactor chamber inside the autoclave and place the 
+upper reactor SS Disc
+ 
+(
+3
+)
+ 
+on top of the reactor chamber. 
+Screw the 
+outer high-quality stainless-steel Body Ca
+p
+ 
+(
+4
+)
+ 
+on the autoclave until it doesn’t turn anymore.
+Add the 
+SS rod
+ 
+(
+5
+)
+ 
+inside the 
+treaded cap
+ 
+(
+6
+)
+ 
+of the autoclave and tighten further
+, a 
+second person is required
+ 
+(No lone working on autoclave)
+ 
+to help with and check the tightening is sufficient
+Place the autoclave in the oven and heat it till reactors safe temperature
+. 
+Autoclave can be heated to 200°C for safe use
+, heating above this temperature will result in deformation of the inner liner
+Increase the temperature of the oven and set heating rate to 5°C/minute only
+After completion of the reaction, remove the autoclave from the oven by using the heat gloves and place it next to the oven on the designated area to cool down to room temp.
+ Not letting the autoclave cool down before opening the cap will result in explosion.
+Once cooled
+ (overnight cooling)
+ unscrew the outer body cap off and remove all the parts.
+Transfer the reactant solution into a different container
+ (Erlenmeyer flask) to clean particles
+Clean the reactor chamber by using acidified EtOH (10 vol%)
+Once cleaned place all dried parts back into the cupboard
+Waste disposal
+All waste disposed of into 
+HYDROCARBON
+ 
+WASTE 
+container, except
+ solid nanoparticle waste
+ which must 
+be collected in special 
+NANOPARTICLE WASTE
+ container.
+Health Surveillance
+ 
+No health surveillance is required as the 
+substances detailed in 
+S
+ection 
+2.3
+ were assessed as part of the Risk/COSHH assessment in 
+S
+ection 
+3
+. 
+When any of these procedures are adapted to include the use of a hazardous substances, a new risk/COSHH assessment is required.
+Emergency Procedure
+Skin b
+urns
+ from Autoclave
+:
+Treat b
+urns
+ immediately
+.
+The affected part should be placed under running water for an appropriate amount of time (at least 10 minutes)
+. Call a
+ First Aider
+. 
+Oven failure: 
+Switch off oven
+. R
+emove autoclave 
+&
+ place on cooling down area
+Remove autoclave from oven carefully and place on the dedicated cool down area and allow to reach room temperature, to allow potential pressure inside the vessel to diminish before opening the autoclave
+Explosion of Autoclave:
+Alarm group members and seek help. Call in physician immediately. 
+Spillage of reagents:
+Clean up spillages immediately.
+Collect any powders and spillages and dispose of them accordingly as specified in 
+S
+ection 
+2
+.5
+ and clean area with EtOH.
+In Case of fire:
+Raise alarm. Evacuate the building
+H225
+: Highly flammable liquid and vapor (danger)
+Chemical skin contact:
+Take off immediately all contaminated clothing. Rinse skin with water/shower. Consult physician.
+H290:
+ 
+May be corrosive to metals (warning)
+H315:
+ 
+Causes skin irritation (warning)
+H317:
+ 
+May cause an allergic skin reaction (warning)
+Chemical eye contact:
+Rinse out with plenty of water. Remove contact lenses. Immediately call-in ophthalmologist.
+H318:
+ 
+Causes serious eye damage (Danger)
+H319:
+ 
+Causes serious eye damage (Warning)
+Chemical ingestion:
+Make victim drink water (2 glasses at most). Consult a physician
+H373:
+ 
+Causes damage to organs through prolonged or repeated exposure
+ (Warning)
+H302:
+ 
+harmful if swallowed (warning)
+Chemical inhalation: 
+Fresh air. Consult a physician
+All accidents and incidents must be reported using the online incident reporting and investigation system (IRIS), including needle stick injuries and cuts in compliance with University Policy Statement OHS 2/03,
+http://www.admin.ox.ac.uk/uohs/policies-guidance/sharps/
+IRIS can be accessed at the following:
+https://oxforduni-remoteforms.info-exchange.com/Incident
+Risk
+ Assessment Including COSHH Measures
+Hazards Identified
+Substance/Item Presenting the Hazard 
+(Quantity and/or Frequency of Use)
+Associated Hazards and Exposure Route
+Existing Control Measures
+(
+Eng
+ / PPE / Management)
+Injury by closing front panel
+(daily)
+Physical injury
+E:
+ A warning sound appears when opening or closing the front panel. Do not interfere with the flow hood while the front panel is in motion
+PPE:
+ 
+*
+M:
+ **
+Spillage of Reactants
+(daily)
+Risk of contamination
+E: 
+Gloves and protective clothing should be worn
+PPE:
+ 
+* 
+change gloves regularly
+M: 
+**
+Teflon lined Autoclave
+(biweekly)
+Physical injury/Explosion
+E: 
+Visual and physical check before placing into oven, designated cooling down area. 
+PPE:
+ 
+*
+M: 
+** S
+econd person required to check cap seal 
+Oven
+(weekly)
+Physical injury
+E: 
+Protective heat gloves are worn when removing items from oven
+PPE:
+ 
+*
+M:
+ **
+Sonicator
+(daily)
+Physical injury
+E: 
+Cover the 
+Sonicator
+ with a noise case
+PPE:
+ 
+*
+M:
+*
+*
+Balance
+(daily)
+Risk of contamination
+E: 
+Make sure balance is clean before and after use
+PPE:
+ 
+*
+M:
+ **
+Ethylene Glycol
+(25 mL)
+H302, H373 (Ingestion)
+E: 
+Visual Check chemical is still intact, change gloves after use
+PPE:
+ 
+*
+M:
+*
+*
+Anhydrous Trisodium Citrate
+(0.325 g)
+N/A
+E: 
+Visual Check chemical is still intact, change gloves after use
+PPE:
+ 
+*
+M:
+ **
+Anhydrous iron (III) chloride
+(0.49 g)
+H290, H315, H317 (skin contact)
+H302 (ingestion)
+H318 (eye contact)
+E: 
+Visual Check chemical is still intact, change gloves after use
+PPE:
+ 
+*
+M:
+ **
+Anhydrous Sodium Acetate
+(1.50 g)
+N/A
+E: 
+Visual Check chemical is still intact, change gloves after use
+PPE:
+ 
+*
+M:
+ **
+EtOH
+(15 mL)
+H225 (highly flammable)
+H319 (eye contact)
+E: 
+keep away from heat source
+PPE:
+ 
+*
+M:
+ **
+IONPs
+Physical (skin contact)
+Risk of contamination
+E: 
+Gloves and protective clothing should be worn
+, IONP stored in a closed 
+container
+PPE:
+ 
+* 
+change gloves regularly
+M:
+ **
+*PPE as specified in 
+Section 2.2
+** New individuals must be trained in the use of the item by an experienced user. SOP reviewed by users and management on an annual basis, training documented in 
+Section 5
+Persons potentially at risk
+User, and anyone near the oven/autoclave following its removal from the oven.
+Training Requirements
+All users synthesising IONP should be trained 
+on
+ the following equipment/procedures by a senior member of the group:
+SOP.JD.002 (IONP 
+synthesis, autoclave
+)
+Oven 
+Sonicator
+Balance
+ 
+All personnel completing any activities specified in 
+Section 2.
+4
+ must be prior trained on this SOP, this is recorded in 
+Section 5
+.
+Practical t
+raining is completed 
+as follows:
+Trainee observes the procedure being executed by the trainer
+Trainee completes the procedure with help from the trainer
+Trainee successfully completes the procedure under direct supervision of the trainer, without any help or direction
+Practical training must be recorded on the group electronic lab book.
+Arrangements for monitoring 
+e
+ffectiveness of 
+c
+ontrol:
+ 
+Fume
+ 
+hoods serviced on an annual basis.
+Equipment 
+electrically
+ tested on an annual basis
+Procedure must be reassessed annual
+ly
+, training recorded in 
+S
+ection
+ 5
+Only trained users are allowed to use the Teflon-lined autoclaves
+Second person is required to help and check cap-tightening
+No lone work on autoclave
+Standard Operating Procedure 
+Approval
+Name
+Role
+Signature 
+Date
+Lillian 
+Leutloff
+Author
+Group Supervisor
+Note: 
+SOP is valid for 1 year after the date of the final approval signature. 
+Standard Operating Procedure 
+Training Record
+Name
+Trainee Signature and Date
+Trainer Signature and Date
+Simon 
+Wikeley

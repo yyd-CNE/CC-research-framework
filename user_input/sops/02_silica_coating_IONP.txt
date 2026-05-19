@@ -1,0 +1,53 @@
+Preparation of 
+Si-IONPs
+:
+Safety:
+Risk Assessment forms for this reaction are found at:
+JJD 
+Gp
+ > Health & Safety > Risk Assessments > Connor > centrifuge
+JJD 
+Gp
+ > Health & Safety > Risk Assessments > Connor > 
+sonicator
+JJD 
+Gp
+ > Health & Safety > Risk Assessments > Connor > fume hood
+COSHH forms for this reaction are found at:
+JJD 
+Gp
+ > Health & Safety > COSHH > Connor > 
+TEOS
+JJD 
+Gp
+ > Health & Safety > COSHH > Connor > common solvents
+JJD 
+Gp
+ > Health & Safety > COSHH > Connor > 
+ammonium hydroxide
+Synthesis:
+Procedure:
+Disperse 
+40
+ mg citrate-SPIONs (100 nm) in
+ 
+12.64
+ 
+m
+L ethanol + 
+3.16
+ mL Milli-Q water + 
+224
+ µL NH₄OH (28–30 
+wt
+ %).
+Sonicate and stir at 35 °C, 450 rpm for uniform dispersion.
+Add TEOS 
+160
+ µL dropwise while maintaining constant stirring.
+React for the desired duration (
+60
+ min).
+Collect 
+by centrifugation (13,500 rpm, 20 min)
+, wash 3× with ethanol, and dry at 60 °C for 2 h.

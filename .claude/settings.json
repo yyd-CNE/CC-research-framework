@@ -1,0 +1,154 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl *)",
+      "Bash(pip install *)",
+      "Bash(python *)",
+      "Bash(python3 *)",
+      "Bash(mkdir *)",
+      "Bash(cp *)",
+      "Bash(mv *)",
+      "Bash(cat *)",
+      "Bash(ls *)",
+      "Bash(find *)",
+      "Bash(wc *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(sort *)",
+      "Bash(uniq *)",
+      "Bash(diff *)",
+      "Bash(git *)",
+      "Bash(echo *)",
+      "Bash(date *)",
+      "Bash(touch *)",
+      "Bash(npm *)",
+      "Bash(npx *)",
+      "WebSearch",
+      "WebFetch"
+    ],
+    "deny": [
+      "Bash(rm *)",
+      "Bash(sudo *)",
+      "Bash(chmod *)",
+      "Bash(chown *)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\16905\\.claude",
+      "d:\\desktop\\CC\\user_input",
+      "d:\\desktop\\CC\\data\\raw_data"
+    ]
+  },
+  "agents": {
+    "project-manager": {
+      "description": "项目总控：任务拆解(WBS)、进度追踪、风险管理、优先级排序",
+      "model": "sonnet"
+    },
+    "literature-researcher": {
+      "description": "文献检索：谷歌学术、关键词、质量分级、文献矩阵",
+      "model": "sonnet"
+    },
+    "experiment-planner": {
+      "description": "实验设计：假设驱动、表征规划、预期结果、判据、安全伦理提醒",
+      "model": "sonnet"
+    },
+    "data-analyst": {
+      "description": "数据分析：统计方法、图表生成、异常检测、数据完整性",
+      "model": "sonnet"
+    },
+    "scientific-writer": {
+      "description": "写作：阶段报告、论文草稿、图表规划、投稿前检查",
+      "model": "sonnet"
+    },
+    "meeting-manager": {
+      "description": "例会管理：模板驱动、任务追踪、决策记录、下周计划",
+      "model": "haiku"
+    },
+    "market-researcher": {
+      "description": "市场调研：行业链、竞品、专利布局、技术成熟度、转化评估",
+      "model": "sonnet"
+    },
+    "fact-checker": {
+      "description": "事实核查：文献结论复核、引用准确性、数据来源验证",
+      "model": "sonnet"
+    },
+    "data-auditor": {
+      "description": "数据审计：统计方法复核、图表一致性、数据完整性、可复现性",
+      "model": "sonnet"
+    },
+    "methodology-reviewer": {
+      "description": "方法学审查：实验设计逻辑、对照设置、样本量、偏倚控制",
+      "model": "sonnet"
+    },
+    "supervisor": {
+      "description": "总监督：所有 agent 合规检查、只读区保护、证据链完整性、遗漏检测",
+      "model": "sonnet"
+    }
+  },
+  "skills": {
+    "literature-review": {
+      "description": "文献调研全流程：检索→筛选→阅读→矩阵→报告",
+      "path": ".claude/skills/literature-review"
+    },
+    "experiment-planning": {
+      "description": "实验计划生成：假设→设计→表征→预期→判据",
+      "path": ".claude/skills/experiment-planning"
+    },
+    "data-analysis": {
+      "description": "数据分析：数据加载→清洗→统计→图表→解读",
+      "path": ".claude/skills/data-analysis"
+    },
+    "weekly-meeting": {
+      "description": "每周例会：使用模板生成会议纪要",
+      "path": ".claude/skills/weekly-meeting"
+    },
+    "phase-report": {
+      "description": "阶段报告：汇总某阶段的所有进展和发现",
+      "path": ".claude/skills/phase-report"
+    },
+    "paper-writing": {
+      "description": "论文写作：结构化草稿→图表→修改→投稿准备",
+      "path": ".claude/skills/paper-writing"
+    },
+    "fact-check": {
+      "description": "事实核查：验证文献引用和结论",
+      "path": ".claude/skills/fact-check"
+    },
+    "data-audit": {
+      "description": "数据审计：复核统计和图表",
+      "path": ".claude/skills/data-audit"
+    },
+    "methodology-review": {
+      "description": "方法学审查：复核实验设计",
+      "path": ".claude/skills/methodology-review"
+    },
+    "risk-tracking": {
+      "description": "风险管理：识别、评估、追踪项目风险",
+      "path": ".claude/skills/risk-tracking"
+    },
+    "evidence-chain": {
+      "description": "证据链检查：逐结论追溯来源",
+      "path": ".claude/skills/evidence-chain"
+    }
+  },
+  "rules": {
+    "path": ".claude/rules"
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "echo \"test-statusline\" && echo \"$(pwd) | opus | ctx:100%\"",
+    "refreshInterval": 10
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo \"文件已修改，请确认是否需要更新 audit/change_log/\" "
+          }
+        ]
+      }
+    ]
+  }
+}

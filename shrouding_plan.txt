@@ -1,0 +1,340 @@
+Hypoxia
+ 
+Tumor
+ Microenvironment-Responsive Receptor-Shrouded Antibody–Polymer Nanoparticles
+.
+A
+bstract
+A polymeric nanoparticle platform is developed, in which hypoxia-reductive cleavable linkers are introduced to construct a 
+polymer
+-shrouded antibody layer. This design enables the antibody to remain functionally “silent” under normal physiological conditions, while undergoing stepwise de-shrouding and functional restoration within the hypoxic tumor microenvironment.
+Background
+：
+Tumour microenvironment
+Unlike normal tissues, the
+ tumor microenvironment (TME) 
+is characterized by a series of distinct physicochemical and biological features, including hypoxia, acidic extracellular pH, elevated reductive conditions, and aberrant enzymatic activity
+[1, 2]
+. 
+Among its defining features, 
+hypoxia
+ is one of the most prominent characteristics of solid tumors. Tumor hypoxia primarily arises from an imbalance between oxygen supply and consumption. Rapid tumor cell proliferation increases oxygen demand, while the formation of abnormal, disorganized, and inefficient vasculature severely limits oxygen delivery. 
+Beyond oxygen deprivation, hypoxia is closely associated with a distinctive reductive microenvironment. Under low-oxygen conditions, intracellular redox homeostasis is altered, resulting in elevated levels of reducing species such as NADPH, glutathione (GSH), and various reductase enzymes, including
+ nitroreductases and azoreductases.
+ In normoxic tissues, molecular oxygen acts as an efficient electron acceptor and competes with these reductive processes, thereby suppressing reduction reactions. However, in hypoxic environments, the absence of sufficient oxygen allows these enzymatic and non-enzymatic reduction pathways to proceed, enabling the activation of reduction-sensitive chemical moieties.
+TME
+ 
+elevated levels of NADPH
+ 
+and GSH in tumours (2 – 10 mM compared to 1 – 2 mM in normal cells) contribute to an
+ acidic
+ (pH ~6.5) and 
+reductive
+ (
+hypoxic conditions
+)
+ microenvironment
+[3]
+.
+Hypoxia
+-
+Responsive
+ 
+polymers
+To achieve selective targeting of tumor tissues, it is essential that functional nanoplatforms remain inactive or shielded under normal physiological conditions while being selectively activated within the TME. 
+Hypoxia-responsive polymers are typically designed by incorporating reduction-sensitive linkers into block copolymer architectures. These linkers remain stable under normoxic 
+conditions but can be cleaved or transformed in hypoxic environments through bioreductive reactions. A representative strategy involves the use of 
+azo bonds
+ (–N=N–) as hypoxia-cleavable linkages to connect functional components within the polymer structure. Under normal physiological conditions, the polymeric segments form a protective shell that spatially shields functional units such as
+ Ab
+, thereby minimizing nonspecific interactions and off-target effects
+[4]
+.
+Upon exposure to hypoxic and reductive conditions, the azo linkages undergo enzymatic reduction, leading to bond cleavage and subsequent decoupling of the polymer segments. This process disrupts the shielding structure and results in the exposure or release of the previously masked functional units. Consequently, the nanoplatform transitions from an inactive (“off”) state in normal tissues to an active (“on”) state within hypoxic tumor regions.
+In this work, we develop a hypoxia-responsive, receptor-shrouded antibody-functionalized nanoplatform based on an iron oxide nanoparticle/silica core–shell architecture. The silica surface is engineered with a hypoxia-cleavable azobenzene linker to anchor a PEG-based shielding layer, while the targeting antibody is stably immobilized on the nanoparticle surface through a mild bioconjugation strategy that preserves its binding activity. Under normoxic conditions, the PEG shell sterically masks the antibody and suppresses nonspecific interactions; upon exposure to the reductive hypoxic tumor microenvironment, azobenzene cleavage triggers PEG detachment and restores antibody accessibility.
+Material preparation
+ 
+and synthesis
+: 
+Nanoparticle Core Selection
+Candidate Nanoparticle
+：
+I
+ON
+P
+ coated with silicon shell
+ (Si-IONP)
+Procedure:
+Disperse 40 mg citrate-SPIONs (100 nm) in 
+12.64 mL ethanol + 3.16 mL Milli-Q water + 224 µL NH₄OH (28–30 wt %).
+Sonicate and stir at 35 °C, 450 rpm for uniform dispersion.
+Add TEOS 160 µL dropwise while maintaining constant stirring.
+React for the desired duration (60 min).
+Collect by centrifugation (13,500 rpm, 20 min), wash 3× with ethanol, and dry at 60 °C for 2 h.
+IONP@SiO
+2
+IONP@SiO
+₂ surface amination
+Procedure:
+Disperse IONP@SiO₂ in anhydrous ethanol
+A
+dding
+ 
+APTES 
+Stir at room temperature or 50 °C for 12 to 24 hours.
+Wash with ethanol 3 to 5 times.
+IONP@SiO
+2
+–NH
+2
+C
+haracterization
+:
+The Zeta Potential is positive
+XPS
+:
+ 
+N 1s 
+peak
+FTIR
+:
+ 
+–NH₂
+ 
+signal
+The antibody 
+binds 
+to
+ IONP@SiO
+2
+-NH
+2
+ 
+via EDC/NHS Coupling
+活化抗体是否可行
+Procedure:
+Prepare the antibody solution in MES buffer (0.1 M, pH 5.5–6.0), at a concentration of 0.1–1 mg/
+mL.
+ 
+Add 
+EDC·HCl
+ and NHS to the antibody solution, using 5–10 mg of each per 10 mg nanoparticles equivalent. 
+Stir gently at room temperature for 15–30 min to activate the antibody. 
+Remove excess EDC/NHS if needed by desalting or buffer exchange into PBS (pH 7.2–7.4). 
+Disperse 10 mg of 
+IONP@SiO
+₂–NH₂ in 5 mL PBS buffer (pH 7.2–7.4). 
+Add the activated antibody solution to the 
+IONP@SiO
+₂–NH₂ dispersion, using 100–500 
+μg
+ antibody per 10 mg nanoparticles. 
+Incubate at 4 °C under gentle shaking for 4–12 h. 
+Collect the nanoparticles by magnetic separation or centrifugation. 
+Wash the nanoparticles 3–5 times with PBS to remove unbound antibody. 
+Block remaining active sites with glycine or ethanolamine for 15–30 min. 
+Collect and wash again with PBS. 
+Redisperse the final product in PBS, PBS + 0.1% BSA, or PBS + 1% trehalose. 
+       
+Ab–
+IONP@SiO
+₂.
+Synthesis 
+of 
+PEG–AZO–NH
+2
+Figure
+. 
+4,4
+′
+-
+Diaminoazobenzene
+.
+PEG-AZO-NH
+2
++
+PEG-NHS
+PEG-AZO-NH
+2
++
+PEG-NHS
+Procedure:
+Dissolve 4-(4-aminophenylazo)benzoic acid in anhydrous DMF and cool it in an ice bath to 0 °C.
+Add NHS and EDC·HCl and stir at 0 °C for 30 minutes
+, 
+Activated carboxyl group
+,
+ 
+Reduce cross-reactions
+.
+The activated AZO solution was dropped into the mPEG-NH₂ solution.
+ 
+Reaction at room temperature away from light
+.
+Sedimentation, centrifuge to collect the sediment, wash 2-3 times, and vacuum dry.
+PEG–AZO–NH
+2
+DOPAC coating on Ab–
+IONP@SiO
+₂ via catechol adhesion
+1.
+Prepare Ab–
+IONP@SiO
+₂ nanoparticles in PBS or borate buffer at a concentration of 1–2 mg/
+mL.
+2.
+Prepare a fresh DOPAC solution in deionized water, PBS, or mildly alkaline buffer.
+3.
+Adjust the reaction buffer to a mildly alkaline pH, typically pH 8.0–8.5.
+4.
+Add the DOPAC solution slowly to the Ab–
+IONP@SiO
+₂ dispersion under gentle stirring.
+5.
+Allow the mixture to react at room temperature for 2–12 h under light protection.
+6.
+Collect the nanoparticles by magnetic separation or centrifugation.
+7.
+Wash the particles 3–5 times with buffer or water to remove free DOPAC.
+8.
+Redisperse the final DOPAC-modified Ab–
+IONP@SiO
+₂ nanoparticles in PBS or storage buffer.
+Final product: DOPAC-coated Ab–
+IONP@SiO
+₂.
+P
+EG
+-azo-
+NH
+2
+ grafted onto the 
+Ab-
+IONP@SiO
+₂ surface
+这一步会不会导致
+P
+EG
+-azo-
+NH
+2 
+修饰在抗体上
+Prepare DOPAC-coated Ab–
+IONP@SiO
+₂ nanoparticles in MES buffer (0.1 M, pH 5.5–6.0. 
+Sonicate gently for 5–10 min to obtain a uniform dispersion. 
+Add fresh 
+EDC·HCl
+ and NHS to activate the carboxyl groups on the DOPAC layer. 
+Stir gently at room temperature for 15–30 min. 
+Collect the nanoparticles by magnetic separation or centrifugation. 
+Wash once with MES buffer to remove excess EDC/NHS. 
+Redisperse the activated nanoparticles in PBS buffer (pH 7.2–7.4). 
+Prepare PEG-AZO-NH₂ in PBS or PBS containing a small amount of DMF if needed for solubility. 
+Add the PEG-AZO-NH₂ solution to the activated nanoparticle dispersion. 
+Use a moderate excess of PEG-AZO-NH₂ to improve coupling efficiency. 
+Incubate at 4 °C or room temperature under gentle shaking for 4–12 h. 
+Collect the nanoparticles by magnetic separation or centrifugation. 
+Wash the particles 3–5 times with PBS to remove unbound PEG-AZO-NH₂. 
+Redisperse the final product in PBS, PBS + 0.1% BSA, or another storage buffer. 
+Final product: PEG-AZO-NH₂-modified DOPAC-coated Ab–
+IONP@SiO
+₂.
+Note
+The reaction conditions of each step need to be carefully examined. Special attention to maintaining the activity of the antibodies throughout the entire process
+.
+I would carefully look for, and cross reference, relevant 
+literature  -
+ there will be publications on, for example, sterically blocking Ab binding and potentially also some consideration of shrouding
+.
+Plan
+0.
+ 
+why we want to selectively cleave in the pathological site – potentially the hypothesis
+ is that it would minimise non-specific recruitment, however given that we would want this to work in serum/blood for diagnostic purposes we would need to contextualise this.
+I am interested in the principle of “microenvironment gated immunorecognition”.  At the moment the antigen and antibody can be anything just to demonstrate proof of principle.  You should think of ways of determining the 
+on particle
+ association 
+eg
+ with the use of fluorescently labelled antigen
+W
+hat antigen is specifically keen to target for this project
+.
+Shroud
+ing polymer 
+PEG
+PEG of different molecular weights (2000,
+ 
+5000, 10000) was selected to investigate the shrouding effect.
+To check the shrouding of the antibody I would do the following:
+Take the silica coated IONPs and coat with APTES to introduce amine functionality. Then covalently tether the Ab (EDC/NHS chemistry) before using PEG-NHS to shroud the Ab. We could compare capture against the native IONPs using 
+echem
+/ELISA for a typical antigen/Ab pair.
+Verification of shrouding
+ 
+effect
+The antigen-binding ability of Ab-IONP@SiO₂ PEG-AZO-shrouded Ab-IONP@SiO₂ and antibody-free IONP@SiO₂ was verified by ELSA and 
+electrochemical 
+methods.
+ 
+And quantify the binding 
+amount
+ of different nanoparticles
+.
+Valida
+tion of hypoxia-triggered antibody exposure
+3
+.1
+ 
+C
+o-incubation of substances such as 
+Na₂S₂O
+₄
+ or
+ GSH with 
+PEG
+-azo-shrouded Ab-IONP@SiO₂
+, and s
+tudy the release of PEG at different time periods
+:
+The release amount of PEG in the solution; 
+The particle size variation of DLS 
+The change of Zeta potential, 
+T
+he change of AZO absorption value in UV-VIS, 
+T
+he change of antibody 
+binding
+ ability.
+3
+.2 
+To more accurately reflect the tumor microenvironment, the above indicators are verified in biological environments (such as cell culture media-simulation systems containing NADPH/
+nitroreductase
+/
+azoreductase
+).
+Reference
+1.
+Singleton, D.C., A. Macann, and W.R. Wilson, 
+Therapeutic targeting of the hypoxic tumour microenvironment.
+ Nature Reviews Clinical Oncology, 2021. 
+18
+(12): p. 751–772.
+2.
+Yang, Y., et al., 
+Design of the tumor microenvironment-multiresponsive nanoplatform for dual-targeting and photothermal imaging guided photothermal/photodynamic/chemodynamic cancer therapies with hypoxia improvement and GSH depletion.
+ Chemical Engineering Journal, 2022. 
+441
+: p. 136042.
+3.
+Li, B., et al., 
+A dual pH- and reduction-responsive anticancer drug delivery system based on PEG–SS–poly(amino acid) block copolymer.
+ RSC Advances, 2017. 
+7
+(48): p. 30242–30249.
+4.
+Cheng, H.-B., et al., 
+Advances in Application of Azobenzene as a Trigger in Biomedicine: Molecular Design and Spontaneous Assembly.
+ Advanced Materials, 2021. 
+33
+(26): p. 2007290.

@@ -1,0 +1,728 @@
+Supplementary Information
+Logic-Gated MRI Contrast by Flux Mediation
+James P. 
+Smith,
+a
+ Connor M. 
+Ellis,
+a
+ Anna M. 
+Duncan,
+a
+ and Jason J. Davis
+*a
+Department of Chemistry, University of Oxford, South Parks Road, Oxford, OX1 3QZ, UK. E-mail: Jason.davis@chem.ox.ac.uk; Tel: +44 (0)1865 275 914 
+1. Experimental 
+1.1 Materials
+ 
+Triethanol
+ amine (TEA) was purchased from Scientific Laboratory Supplies. 37% hydrochloric acid (HCl), 
+N,N
+-dimethylformamide (DMF) and 70% nitric acid (HNO
+3
+) were purchased from Fischer Scientific. DOTA-NHS ester was purchased from 
+CheMatech
+. All other chemicals were purchased from Merck and used as received. Ultrapure water (Millipore) with a resistivity of 18.2 MΩ∙cm was used throughout.
+1.2 Characterisation 
+NMR spectra were recorded by dispersing the sample (ca. 5-10 mg) in the 0.7 mL of the desired deuterated solvent and acquired on a 2-channel Bruker AVIII 400 
+nanobay
+ instrument running TOPSPIN 3 equipped with a 5 mm z-gradient broadband multinuclear probe. Attenuated Total Reflectance infrared (ATR-IR) spectra were recorded on an IRTracer-100 (Shimadzu) spectrometer. Ultraviolet-visible (UV-Vis) spectra were obtained using a UV-2401PC (Shimadzu) spectrometer. ICP-MS measurements were performed using a PerkinElmer 
+NexION
+ 2000B ICP-MS spectrometer. 
+Samples were prepared for
+ ICP-MS 
+by digestion
+ in 3.00 mL of concentrated (70%) HNO
+3
+ at room temperature for > 24 h. Then, 
+0.2847 mL of the digested sample was added to 
+deionised 
+water to achieve a total volume of 15 
+mL
+.
+ The [Gd
+3+
+] calibration curve was prepared using SPS-SW2 standard (
+Spectrapure
+ Standards, Oslo). A Malvern 
+Zetasizer
+ Nano with a 532 nm laser as the light source was employed for the Dynamic Light Scattering (DLS) analysis. The samples for DLS were prepared by dispersing the nanoparticles 
+DI water, DI Water/EtOH, or 10 mM K
+2
+SO
+4
+. 
+Barrett–Joyner–
+Halenda
+ (BJH) nitrogen adsorption-desorption analyses were obtained using a Micromeritics TriStar II PLUS surface characterisation analyser. Thermogravimetric analysis (TGA) was performed using a METTLER TOLEDO micro and ultra-micro balances. MRI measurements were performed using an inversion recovery pulse sequence on a 
+Spinsolve
+ 60 T1 
+Magritek
+ 1.4 T NMR machine (2 scans, acquisition time 1.6 s, repetition time of 10 s, max inversion time of 
+2
+ s and 11 steps). The measurements were recorded for 
+1.0x, 
+0.5x,
+ and
+ 0.25x dilutions of each sample, with the values calculated from the gradient of the linear fit 
+𝑟
+1
+ of a plot of 1/
+T
+1
+ versus the concentration of Gd (III) (as determined by ICP-MS).
+1.3 Synthesis 
+1.3
+ 
+Schematised depiction of the synthetic steps required to produce Gd-MSNs.
+1.3.1. Mesoporous Silica Nanoparticles Covalently Modified with Gd-DOTA (Gd-MSNs)
+1
+0.3% NH
+2
+-MSNs: 
+The synthesis of 
+double-delay NH
+2
+-MSNs
+ was performed as a combination of the syntheses for 
+short-delay 
+and 
+long-delay
+ 
+NH
+2
+-MSNs
+ previously reported by our group.
+1,
+2
+ 
+Cetyl
+ trimethylammonium bromide (CTAB, 0.645g, 1.77 mmol) and triethanolamine (TEOA, 1.029g, 6.9 mmol) were dissolved in 1.88 mL water and 16.20 mL ethanol. The mixture was stirred at 80 °C for 20 minutes to allow for micelle formation. Tetraethyl orthosilicate (TEOS, 1.156 mL, 5.18 mmol) was then added dropwise at 1 mL/min into the reaction mixture under stirring. After 10 minutes, 3-aminopropyltriethoxysilane (APTES, 2.6 
+μL
+) was added to the mixture. After 50 additional minutes of stirring, another 2.6 
+μL
+ of APTES was added alongside 2.23 
+μL
+ of TEOS. 
+The reaction was then stirred for a total reaction time of 2h. The mixture was then cooled down to room temperature, whereupon the particles were collected via centrifugation (13500 rpm, 20 min). The particles were then purified using centrifugation in ethanol (2x). 30 minutes of sonication in acidified EtOH (10 vol%) was then used to remove the CTAB template. The particles were washed two additional times with EtOH. The 
+particles were then collected via centrifugation and dried under vacuum for 24h to yield the desired double delay aminated MSNs. 
+Gd-MSNs:
+ 200 mg of dried 
+NH
+2
+-MSNs
+ were dispersed in 15 mL DMF via sonication. Then, 5.25 
+mol of DOTA-NHS ester and 150 
+μL
+ of triethylamine were added to the reaction flask. The resultant mixture was stirred at r.t for 24 h. The nanoparticles were then collected by centrifugation at 13,500 rpm for 20 min and washed three times with EtOH to produce the desired DOTA modified MSNs (DOTA-MSNs). The obtained DOTA-MSNs were dispersed in 10 mL of EtOH to which 10 
+μmol
+ of GdCl
+3
+.6H
+2
+O was added. Then, vigorous stirring was carried out for 24 h at 
+r.t.
+ The Gd-doped nanoparticles (Gd-MSNs) were washed three times with EtOH and dried under vacuum.
+Surface Aminated 
+GdMSNs
+: 
+50 mg of 
+GdMSNs
+ 
+were dispersed in a mixture of water and ethanol (5/2 mL) with 400 microliters of ammonium hydroxide. 40 microliters of APTES 
+were
+ then added dropwise and the mixture was stirred at RT for 24 hours. The particles were then collected via centrifugation and washed with EtOH three times. The particles were dried under vacuum
+ at 50°C overnight.
+Surface 
+Carboxylated
+ 
+GdMSNs
+ (COOH-
+GdMSNs
+): 
+40 mg of 
+Surface Aminated 
+GdMSNs
+ were dispersed in 5 mL of anhydrous DMF to which 30 mg of succinic anhydride was added. The mixture was stirred at RT for 24 hours. The particles were collected via centrifugation and washed with EtOH, DMF, EtOH. The particles were dried under vacuum
+ at 
+50°C overnight.
+AZO-
+GdMSNs
+: 
+30 mg of 
+COOH-
+GdMSNs
+ were dispersed in 5 mL anhydrous DMF and was cooled to 0c. 10.88 mg of NHS and 18.4 mg of EDC*HCl were then added. The mixture was stirred for 30 mins at 0c, and was then allowed to rise to RT and was stirred for an additional 1.5 hours. 30.355 mg of AZO was then dissolved in 4 mL anhydrous DMF, and 40.4 microliters of TEA was then added. 
+The AZO solution was then added to the activated MSN dispersion and the mixture was stirred at RT for 24 hours. DLS confirmed the lack of particle cross-coupling. The particles were collected via centrifugation and cleaned with EtOH, DMF, EtOH. The particles were dried under vacuum at 
+50°C overnight
+.
+CPADB
+-AZO-
+GdMSNs
+: 
+37.24 mg of 
+CPADB
+ was dissolved in 5 mL anhydrous DMF at 0
+°
+C
+. 18.4 mg of NHS and 33.0 mg of DCC were then added. The mixture was stirred for 30 mins at 0
+°
+C
+, and was then allowed to rise to RT and was stirred for an additional 30 minutes. The precipitated 
+dicyclohexylurea (
+DCU) was
+ filtered out of solution. 30 mg of 
+AZO-
+GdMSNs
+ were dispersed in 4 mL of anhydrous DMF, and 20.2 microliters of TEA w
+ere
+ added. The 
+CPADB-NHS was
+ added to the MSN dispersion and the mixture was stirred 
+at RT 
+for 24 hours. The particles were collected via centrifugation and washed with DMF, EtOH, EtOH. The particles were dried under vacuum
+ at 30°C overnight.
+CPADB
+-NHS: 
+139.69 mg of 
+CPADB
+, 69.054 mg of NHS and catalytic DMAP were dissolved in 6 mL anhydrous DCM and cooled to 0c. 113.483 mg of DCC was then added to the mixture and it was stirred for 2h and allowed to rise to RT. The mixture was then cooled to -20c to encourage precipitat
+ion
+ of DCU, which was then filtered out of the mixture. The solvent was removed under reduced pressure and the solid was dried under vacuum 
+at RT 
+to yield 
+CPADB
+-NHS. Calc. 
+m/z
+ 377.4, found 
+m/z 
+377.32 [M+H+]. 
+CPADB
+-AZO: 
+207.04 mg of 
+CPADB
+-NHS was added to a mixture of 
+120.625 mg of 
+4-((4-
+Aminophenyl)
+diazenyl
+)benzoic acid
+ and 104.5 microliters of TEA in 15 mL of anhydrous DCM. The mixture was stirred for 24 hours at RT in the dark. The solvent was removed under reduced pressure. The residue was dissolved in 15 mL of ethyl acetate and washed twice with 10 mL 0.1N HCl, and once with 15 mL brine. The organic layer was collected and dried over MgSO
+4
+. The solvent was reduced via rotary evaporation. The concentrated residue was purified via silica gel column chromatography (
+95/5 DCM/
+EtOAc
+, 0.1% formic acid
+). Found 
+m/z
+ 531.25 [M+HCOO-]-.
+CPADB
+-AZO-Silane: 
+167.53 mg of 
+CPADB
+-AZO was dissolved in 15 mL of anhydrous DCM with 46.035 mg of NHS and cooled to 0c. 75.655 mg of DCC was then added and the mixture was stirred for 30 minutes, allowed to warm to RT, and stirred for an additional hour. 
+A solution of 78 microliters of APTES in 2 mL of anhydrous DCM was added to the mixture dropwise. The mixture was stirred for 24 hours in the dark. The solvent was removed under a stream of nitrogen. The crude product was triturated with 30 mL of
+ cold
+ anhydrous 
+toluene
+. The impurities were filtered out and the 
+solvent
+ was removed via 
+rotary evaporation
+. The crude residue was then purified via silica gel column chromatography with 1:2 dried 
+EtOAc
+/Hexane to yield a viscous red oil.
+ All reactions were carried out under an 
+argon atmosphere.
+CPADB
+-AZO-
+GdMSNs
+ (via silane): 
+50 mg of 
+GdMSNs
+ were dispersed in a mixture of EtOH and water (9:1 mL). 100 microliters of ammonium hydroxide
+ were
+ added. 35 microliters of the 
+CPADB
+-AZO-Silane
+ was then added to the mixture, and it was allowed to stir at RT in the dark for 24 hours. 
+The particles were collected via centrifugation and washed with DMF, EtOH, EtOH. 
+They were then dried under vacuum. 
+   
+pDMAEMA
+-AZO-
+GdMSNs
+: 
+15 mg of 
+CPADB
+-AZO-
+GdMSNs
+ 
+were suspended in 5 mL DMF. 0.594 mg of AIBN and 151.5 microliters of DMAEMA were added. The mixture was sealed and degassed with dry argon for 20 minutes. The mixture was stirred at 70c for 48 hours. The particles were collected via centrifugation and washed with DMF, EtOH, EtOH. The particles were dried under vacuum.
+pMAA
+-AZO-
+GdMSNs
+: 
+15 mg of 
+CPADB
+-AZO-
+GdMSNs
+ 
+were suspended in 5 mL DMF. 0.594 mg of AIBN and 152.4 microliters of MAA were added. The mixture was sealed and degassed with dry argon for 20 minutes. The mixture was stirred at 70c for 48 hours. The particles were collected via centrifugation and washed with EtOH, EtOH, EtOH. The particles were dried under vacuum.
+HMSNs
+: 
+A mixture of 25 mL EtOH, 0.7 mL water, and 0.9 mL ammonium hydroxide was prepared and mixed at RT for 20 minutes. 0.875 mL TEOS was then added dropwise and stirred for 24h. The particles were collected and washed with water, EtOH, EtOH
+ and then suspended in 12.5 mL water. 
+A mixture of 3.41 mL EtOH, 25 mL water, 33.7 
+uL
+ TEA, and 87.5 mg CTAB was prepared and mixed at 80c for 30 minutes. The particle suspension was then added and stirred for 30 minutes. 
+159.63 
+uL
+ of 
+TEOS was then added dropwise and the mixture was stirred for 3 hours. The particles were collected and washed with EtOH and then suspended in 12.5 mL water.
+1925 mg of sodium carbonate was dissolved in 12.5 mL water and stirred at 50c for 15 minutes. The particle suspension was then added and the mixture was stirred at 50c for 10 hours. 
+The particles were collected and washed with water, EtOH, EtOH. The particles were dispersed in 20 mL acidified
+ EtOH (3
+%
+ HCl by volume) and refluxed at 80c for 6 hours, three times. The resulting HMSNs were washed with water, EtOH, EtOH, and dried under vacuum. 
+NH
+2
+-HMSNs: 
+30 mg of 
+HMSNs
+ were dispersed in a mixture of EtOH and water (6/3 mL) and 480 
+uL
+ of ammonium hydroxide was added. 
+49.14 
+uL
+ of APTES was added dropwise and the mixture was stirred for 24 hours. The particles were collected and washed with EtOH x3. The particles were dried under vacuum at 50c.
+COOH-HMSNs: 
+30 mg of 
+NH
+2
+-HMSNs
+ were dispersed in 
+5 mL anhydrous DMF. 50 mg of succinic anhydride was then added and the mixture was stirred for 24 hours. The particles were collected and washed with EtOH x3. The particles were dried under vacuum at 50c.
+AZO-HMSNs: 
+15
+ mg of 
+COOH-HMSNs
+ were dispersed in 
+7
+ mL anhydrous DMF and was cooled to 0c. 1
+6.32
+ mg of NHS and 
+27.6
+ mg of EDC*HCl were then added. The mixture was stirred for 30 mins at 0c, and was then allowed to rise to RT and was stirred for an additional 1.5 hours. 
+45.53
+ mg of AZO was then dissolved in 4 mL anhydrous DMF, and 
+60.6
+ microliters of TEA was then added. The AZO solution was then added to the activated 
+H
+MSN dispersion and the mixture was stirred at RT for 24 hours. DLS confirmed the lack of particle cross-coupling. The particles were collected via centrifugation and cleaned with EtOH, DMF, EtOH. The particles were dried under vacuum at 50c.
+CPADB
+-AZO-
+H
+MSNs: 
+55.86
+ mg of 
+CPADB
+ was dissolved in 
+7
+ mL anhydrous DMF at 0c. 
+27.6
+ mg of NHS and 
+49.5 
+mg of DCC were then added. The mixture was stirred for 30 mins at 0c, and was then allowed to rise to RT and was stirred for an additional 30 minutes. The precipitated DCU was filtered out of solution. 
+25
+ mg of 
+AZO-
+H
+MSNs
+ were dispersed in 
+5
+ mL of anhydrous DMF, and 
+30.3
+ microliters of TEA was added. The activated 
+CPADB
+ was then added to the 
+H
+MSN dispersion and the mixture was stirred
+ for 24 hours. The particles were collected via centrifugation and washed with DMF, EtOH, EtOH. The particles were dried under vacuum.
+pDMAEMA
+-AZO-HMSNs: 
+20 mg of 
+CPADB
+-AZO-HMSNs
+ were 
+dispersed in 5 mL of 1:1 DMF/water with 30 mM Gd-DOTA. The dispersion was mixed at RT for 2 hours and then collected via centrifugation
+. 10 mg of these particles were dispersed in 5 mL DMF with 30 mM Gd-DOTA
+, to which 0.594 mg AIBN and 151.5 
+uL
+ DMAEMA were added. The mixture was sealed and degassed with dry argon for 20 
+minutes. The mixture was stirred at 70c for 48 hours. The particles were collected via centrifugation and washed with DMF, EtOH, EtOH. The particles were dried under vacuum.
+2.0 Characterisation
+ESI 1A.
+ Determination of the concentration of unchelated Gd(III) present within the native Gd-MSNs. A calibration curve of various Gd(III) concentrations using the UV-vis absorbance of the lanthanide sensitive dye Arsenazo(III) at 655 nm. Analysis of the titration revealed that there was 0.1765 μM of free Gd(III) present at a concentration of 1 mg/mL of particles (0.005% of total Gd(III)).
+E
+SI 1B.
+ Theoretical modelling of the 
+relaxivity
+ contributions of the unchelated 
+Gd(
+III). Depending on the amount of vacant coordination sites on the ion (where 1 would be highly chelated by silica, and 9 would be complete solvation), the free ions may contribute between 0.02-0.14 mM
+-1
+ s
+-1
+ towards the overall 
+relaxivity
+ (27.6 mM
+-1
+ s
+-1
+).
+ESI 2.
+ Barrett-Joyner-
+Halenda
+ (BJH) pore size distributions of unmodified 
+GdMSNs
+, and 
+GdMSNs
+ post-polymerisation with DMAEMA. Reduction in the total pore volume, and a
+ 4-angstrom reduction
+ in average pore size shows the effective blocking of pores by the grafted polymer. 
+ESI 3.
+ Optimised structures for CPADB-AZO (2.35 nm
+, left
+) and CPADB-AZO-Silane (3.12 nm
+, right
+) by DFT b3lyp method.
+E
+SI 4.
+ Calibration curves generated from solutions of the target molecule in DMF ranging from 0-50 micromolar, generated via UV-
+Vis
+ spectra. Max absorbance values of the target peaks obtained from spectra of nanoparticle dispersions concentrated at 0.1 mg/mL are inset into the spectra. SI-RAFT refers to a 
+pDMAEMA
+-AZO-
+GdMSN
+. The max π -> π* absorbance of AZO is found at 371 nm. The max 
+trithiocarbonate
+ (or 
+dithiobenzoate
+) absorption is found at 310 nm.
+Particle
+Grafting Density
+AZO-
+GdMSN
+1.871 groups per nm
+2
+CPADB
+-AZO-
+GdMSN
+1.865 groups per nm
+2
+ESI 5.
+ The grafting density of the two AZO and CPADB, calculated via dividing the absolute number of AZO or CPADB in 1 mL of solution over the total silica surface area in 0.1 mg of particles.
+1
+ The grafting densities demonstrate a 99% conversion of AZO to CPADB-AZO via the employed amide coupling.
+E
+SI 6.
+ The DLS characteristics of the synthesised particles and the final, reductively cleaved product. All errors represent a single standard deviation above and below the presented value. Particles are A.) The native GdMSN, B.) COOH-GdMSN, C.) AZO-GdMSN D.) CPADB-AZO-GdMSN (via successive surface functionalisation, E.) CPADB-AZO-GdMSN (via CPADB-AZO-Silane) F.) pDMAEMA-AZO-GdMSN, and G.) the reductively cleaved particle. TEM imaging of (F) stained with uranyl acetate shows the characteristic dark outer shell of a polymer coated particle.
+E
+SI 7.
+ The monomer conversion plots of the SI-RAFT polymerisation of DMAEMA as monitored by 
+1
+H NMR. The final conversion was 49.9% of the added monomer. The internal standard dimethyl sulfone was used to determine this value. The polymerisation demonstrates pseudo-first order kinetics until ~30% monomer conversion.
+E
+SI 8.
+ The thermogravimetric analysis (TGA) of 
+GdMSNs
+, 
+pDMAEMA
+-AZO-
+GdMSNs
+, and 
+pDMAEMA
+-AZO-HMSNs. The weight losses at 700c for the particles are 9.6%, 35.1%, and 30.1%, respectively. 
+ESI 9.
+ Attenuated total reflectance infrared spectroscopy (ATR-IR) spectrum of the synthesised particles.
+ESI 
+10
+.
+ The reversible swelling of the pH-sensitive 
+pDMAEMA
+ coating of the particle, as the pH is 
+inverted across the 
+p
+K
+a
+ (~6.4).
+ESI 1
+1
+.
+ The UV-spectra of the 
+particles exposed to reductant only or reductant and concurrent acid, showing that both are required for the characteristic peak of the reduced cross-linker (aniline moiety) to appear at 290 nm, w
+hile showing how reduction occurs rapidly under these conditions.
+ESI 12.
+ 
+The impact of grafting density on the conformation of the bound polymer when exposed to a good solvent. Low grafting density polymers (associated with the graft-to approach) adopt a globular conformation determined by their radius of gyration. This allows for steric gating between the reductant and cross-linker even when exposed to an acidic solution. Higher grafting polymers (associated with SI-RAFT) adopt the brush conformation, with significantly less polymer localised to the particle surface.
+Aromatic signals of CTA and AZO
+Aromatic signals of CTA and AZO
+Polymer backbone 
+aliphatic signals
+Polymer backbone 
+aliphatic signals
+ESI 13.
+ 
+The 
+1
+H NMR spectrum of the residue collected 
+from the typical polymer cleavage reaction. The spectrum shows the characteristic 
+pDMAEMA
+ peaks, as well as aromatic signals resulting from the CTA and 
+reduced 
+aniline derivative terminating the polymer.
+ESI 14.
+ TEM imaging of the HMSNs, showing 
+an
+ electron dense and porous outer shell, with a hollow interior, the characteristic morphology of an HMSN.
+A
+B
+A
+B
+ESI 15
+.
+ Raw phantom MRI images. 
+A.) The 
+pDMAEMA
+-AZO-
+GdMSNs
+ with pure water on the left, pH
+ 8.0 R- in the middle, and pH 5.0 R+ to the right. B.) The 
+pDMAEMA
+-AZO-HMSNs with pure water on the left, pH 8.0 R- in the middle, and pH 5.0 R+ to the right.
+ESI 16.
+ Leakage of Gd-DOTA from the 
+pDMAEMA
+-AZO-HMSNs in pH 8.0 R- over 64 hours.
+ Aliquots were collected by centrifuging out the particles at 13500 RPM and collecting a 300 
+uL
+ aliquot for ICP-MS. 
+The particles were immediately redispersed via sonication. 
+The initial 10% “leakage” can be attributed to Gd-DOTA weakly adsorbed to the polymer brush, with no additional cargo being released prior to dual-stimuli exposure.
+ESI 1
+7
+.
+ Analysis of Solomon-Bloembergen-Morgan (SBM) Theory
+3-5
+:
+The observed longitudinal 
+relaxivity
+ value can be separated into the sum of its inner sphere (IS), second sphere (SS) and OS contributions (OS) (Eq. 1):
+;
+  
+(
+1)
+with 
+ representing the longitudinal and transversal contributions respectively. The IS contribution arises from the nuclear spin residing in water molecules occupying the first coordination sphere of the paramagnetic ion and is summarised by the theory of Solomon, Bloembergen, and Morgan (SBM theory), as shown in Equation 2:
+;
+,
+      
+  
+(
+2)
+where:
+ is the number of bound IS water molecules (
+;
+ is the water concentration;
+ is the relaxation time of the water bound to the metal (
+;
+ is the residence lifetime of the IS water molecules (
+).
+From modified SBM theory, the IS longitudinal relaxation times, 
+, can be expressed as:
+;
+  (
+3)
+where:
+the constant 
+ is given by 
+;
+and:
+ is the proton gyromagnetic constant (
+);
+ is the electronic g-factor (
+);
+ is the total electron spin of the material ion (
+ for Gd
+3+
+)
+;
+ is the Bohr magneton (
+);
+ is the vacuum permeability (
+);
+ is the distance between the metal ion and proton (
+);
+ and 
+ are the angular proton and electronic Larmor frequencies (with 
+, 
+, and 
+ the magnetic field strength);
+ is the hyperfine coupling constant (in J);
+ and 
+ are the relaxation times for the dipole-dipole and scalar relaxation mechanism between the water protons and the paramagnetic centre. The scalar contribution is often neglected and deemed to be negligible. 
+The dipole-dipole, 
+ and 
+,
+ 
+and scalar, 
+, correlation times are defined as:
+;
+  
+(
+4)
+;
+  
+(
+5)
+where 
+ is associated with 
+ or 
+ relaxation respectively.
+ denotes the tumbling rate of the complex;
+ are given by:
+;
+  
+(
+6)
+;
+  
+(
+7)
+where:
+ is the mean square zero field splitting (ZFS) energy (
+);
+ is the correlation time for splitting (
+ ps);
+Internal motion, where there are differences between the slow global motion of the supporting scaffold (e.g., inorganic nanoparticle or polymer micelle) and faster local motion due to internal flexibility, can also be modelled. This was originally reported by Lipari and Szabo and involves approximating the spectral density function as:
+; 
+              
+  (
+8)
+where:
+;
+  
+    
+   
+  
+     
+   
+(
+9)
+;
+ 
+   
+        
+            
+ 
+   (
+10)
+and:
+ denotes an order parameter that takes a value between 0 and 1;
+ is the global correlation time;
+ is the local correlation time;
+ the local correlation time which accounts for fast local motion (
+).
+Depending on the value of 
+ the motion is either governed by the global relaxation time (
+) or the fast local motion (
+).
+The OS contribution to the longitudinal 
+relaxivity
+, arising from the translational diffusion of water molecules in the vicinity of the paramagnetic ion, can be summarised by the following equation as initially described by Freed:
+56,57
+;
+         
+   
+(
+11)
+ is the concentration (in mM) of the paramagnetic ions in solution, 
+ the distance between the metal ion and proton (estimated at 
+ nm for OS),
+ the sum of the diffusion coefficients of bulk water and the complex, and 
+ Avogadro’s constant (
+). 
+ and 
+ are the angular proton and electronic frequencies (
+, 
+, with 
+ the magnetic field strength), and 
+ the hyperfine coupling constant (in J). 
+ is the real part of the spectral density function 
+) which is given by:
+ 
+(12)
+with 
+ (
+) representing the diffusion correlation time. All other quantities have been prior defined (
+vide supra
+).
+ESI 17.1.
+ Inner sphere (IS) nuclear magnetic resonance dispersion (NMRD) profiles of the 
+pDMAEMA
+-AZO-
+GdMSNs
+ under each condition, as well as the native 
+GdMSN
+. At the measured 1.41T, there is a 38.73x enhancement of the inner sphere 
+relaxivity
+ when comparing the native particle to the particle under acidic and reducing conditions. The optimal IS enhancement would be 49.88x at 0.97T. 
+Native conditions are at pH > 
+p
+K
+a
+ of 
+pDMAEMA
+, A is exposure to solely acidic conditions (pH < 
+p
+K
+a
+), R is exposure to solely reductant, and R + A is concurrent stimuli exposure
+.
+ESI 1
+7
+.2.
+ The
+ 
+dependence of inner sphere 
+relaxivity
+ on the residence time of water, with the four 
+measurement conditions marked on the curve
+. Native conditions are 
+at pH > 
+p
+K
+a
+ of 
+pDMAEMA
+, A is exposure to solely acidic conditions (pH < 
+p
+K
+a
+), R is exposure to solely reductant
+, and R + A is concurrent stimuli exposure.
+ESI 18.
+ 
+Calculations for the weight percent of the polymer brush.
+References:
+1.
+D. Yuan, C. M. Ellis, F. E. Mózes and J. J. Davis, Chemical Communications, 2023, 59, 6008–6011.
+2.
+J. J. Davis, W. Y. Huang and G. L. Davies, J Mater Chem, 2012, 22, 22848–22850.
+3.
+P. Caravan, C. T. Farrar, L. Frullano and R. Uppal, Contrast Media Mol Imaging, 2009, 4, 89–100.
+4.
+J. A. Peters and K. Djanashvili, European Journal of Inorganic Chemistry, 2012, 2012, 1961–1974.
+5.
+G. Lipari and A. Szabo, Journal of the American Chemical Society, 1982, 104, 4546–4559.

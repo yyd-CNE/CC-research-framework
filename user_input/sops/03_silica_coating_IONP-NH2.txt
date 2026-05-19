@@ -1,0 +1,50 @@
+APTES
+NH
+2
+APTES
+NH
+2
+Protocols: 
+Disperse 50 mg of 
+IONP@SiO
+₂ in 24 mL absolute ethanol and 1 mL deionized water. Sonicate for 20 min until a homogeneous suspension is obtained.
+Add 200 μL APTES dropwise under magnetic stirring. Continue stirring for several minutes to ensure complete mixing. Purge the reaction system with nitrogen or argon if available. 
+Stir
+ (
+400-500 
+rpm
+)
+ the reaction mixture at 
+room temperature 
+for 24 h 
+or 50 °C
+ for 12 h.
+Collect nanoparticles by magnetic separation or centrifugation
+ (
+13,500 rpm, 10-20 min
+)
+. 
+Redisperse nanoparticles in ethanol
+ by 
+Sonicate briefly. Collect nanoparticles again by centrifugation
+ (
+13,500 rpm, 10-20 min
+)
+ or magnetic separation. 
+Repeat ethanol washing 3–5 times. 
+Optionally wash once with deionized water or PBS. 
+Dry nanoparticles under vacuum at 30–40 °C overnight.
+Redisperse nanoparticles in ethanol, deionized water, or PBS. 
+Store at 4 °C protected from light. 
+Characterization
+DLS
+A slight increase in hydrodynamic diameter may be observed after APTES grafting.
+Zeta Potential
+The surface charge should shift toward more positive values after amination.
+FTIR
+Characteristic peaks typically include:
+N–H bending at approximately 1550–1650 cm⁻¹ 
+C–H stretching at approximately 2850–2950 cm⁻¹ 
+Si–O–Si stretching at approximately 1000–1100 cm⁻¹ 
+XPS
+Appearance or enhancement of the N 1s signal confirms successful surface amination.

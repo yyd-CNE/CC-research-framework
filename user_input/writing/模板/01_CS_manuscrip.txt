@@ -1,0 +1,1397 @@
+Department of Chemistry, University of Oxford, South Parks Road, Oxford, OX1 3QZ, UK. E-mail: Jason.davis@chem.ox.ac.uk; Tel: +44 (0)1865 275 914 
+ 
+Department of Chemistry, University of Oxford, South Parks Road, Oxford, OX1 3QZ, UK. E-mail: Jason.davis@chem.ox.ac.uk; Tel: +44 (0)1865 275 914 
+ 
+Received 00th January 20xx,
+Accepted 00th January 20xx
+DOI: 10.1039/x0xx00000x
+AND-Logic MRI Contrast by Water Flux Modulation
+James P. Smith
+ a
+, 
+Connor M. Ellis
+a
+, 
+Anna M. Duncan
+a
+, and Jason J. Davis
+*a
+Stimuli-responsive MRI agents enable disease-specific imaging by selectively modulating generated contrast in pathological microenvironments. To date these moieties have been largely limited to those of low signal:noise that respond to one specific (potentially false positive) trigger. In this work AND-logic gated silica nanoparticles, modified with a pH-responsive poly(2-(dimethylamino)ethyl methacrylate) (pDMAEMA) shell tethered to the particles by a reducible 4,4’-diaminoazobenzene (AZO) cross-linker, are reported that support very high levels of contrast switching exclusively under concurrent mildly acidic and reducing conditions; hallmarks of solid tumours, myocardial ischemia, and chronic inflammation.
+Introduction
+Magnetic resonance imaging (MRI) is a powerful non-invasive imaging technique widely used by clinicians to detect and monitor a broad range of pathological conditions, due to its high spatial resolution and deep tissue penetration.
+1
+ However, the inherently low signal-to-noise ratio arising from the relatively small variation in longitudinal relaxation times (
+T
+₁) across soft tissues can limit diagnostic clarity, leading to poor tissue delineation and reduced image contrast.
+2
+ Paramagnetic contrast agents (CAs), commonly based on Gd
+3+
+ chelates can mitigate this limitation by increasing the baseline longitudinal relaxation rate. Their efficacy is quantified by the longitudinal relaxivity, 
+r
+1
+ (defined as Δ(1/
+T
+1
+)/[CA]).
+3
+ High relaxivity values require a lower [CA], and therefore a lower administered dose of clinical agent, to generate effective and observable improvements in image contrast. 
+Prior work has shown that Gd-doped mesoporous silica nanoparticles (
+GdMSNs
+) 
+constitute
+ a synthetically tuneable and biocompatible CA capable of delivering substantial 
+T
+1
+ contrast.
+4-6
+ Their amenability to post-synthetic modification with organic or inorganic–organic hybrid functionalities allows the incorporation of peripheral motifs such as acids, bases, or labile intra- and supramolecular interactions, conferring pronounced environmental responsivity. Contrast modulation can be triggered by endogenous or exogenous stimuli, including pH, temperature, light exposure, or enzymatic activity.
+7, 8
+ Such stimul
+i
+-mediated responses are attractive for disease-specific 
+reporting, facilitating targeted and enhanced diagnostic imaging.
+9
+For 
+paramagnetic 
+nanoparticulate contrast agents, 
+r
+₁ is determined by the accessibility and mobility of water molecules
+ (residence time 
+τ
+M
+, and diffusional correlation time 
+τ
+D
+)
+10
+ in close proximity to the 
+metal
+ centres. 
+When these centres are embedded in mesopores we have shown that a particle-peripheral polymeric surface capping gates water access and so 
+r
+₁.
+11
+ 
+When the polymer is collapsed, the gate is closed
+,
+ and the contrast generated becomes limited by the mesopore water volume (which fully relaxes on a timescale that is short relative to the interval between radiofrequency pulses). Under conditions where the polymer conformation switches to that of an extended brush water exchange with bulk is enabled and 
+r
+₁/contrast grows markedly.
+In the design of targeted nanoparticle 
+theranostics
+, redox-sensitive moieties have attracted considerable interest, as reducing microenvironments 
+represent a hallmark 
+of numerous pathological states, including cancer and cardiomyopathy. The overproduction of endogenous reductants is both a consequence of, and a contributor to, the disease pathogenesis.
+12, 13
+ 
+A range of redox-labile functionalities, such as disulfide linkages, have, accordingly, been incorporated into molecular contrast agents to enable environment-specific imaging
+.
+14
+ 
+These efforts, however, have largely focused on small-molecule systems (of low relaxivity).  Translation to much higher contrast supporting nanoparticulate agents has, thus far, been limited to studies of triggered aggregation/dispersion with T
+2
+-active superparamagnetic entities
+.
+15
+ 
+Figure 
+1
+.
+ Schematic depiction of the generation of AND-logic gated MR contrast nanoparticulate scaffolds. (A) Surface Initiated-Reversibility Addition Fragmentation Transfer (SI-RAFT) enables surface grafting 
+of 
+a 
+pDMAEMA
+ 
+brush 
+to
+ the 
+MSN
+ surface. 
+Successive modification
+ with an aminated silane (APTES), succinic anhydride, 
+AZO
+, and the chain transfer agent (CTA)
+ yields the desired particle
+s
+. (B) 
+Upon simultaneous exposure to acid and reductant, tertiary amine protonation facilitates polymer expansion, reagent access and reductive cleavage of the azo (N=N) bonds, releasing the surface tethered polymer 
+(
+degree of polymerisation, 
+D
+P 
+≈ 23)
+.
+ 
+ This, in turn, switches on diffusive water access to the MSN-pore-confined Gd-chelates. Reductant access to the azo bonds is enabled only at low 
+pH.
+ Upon meeting these specific conditions, MRI contrast is fully activated.
+Figure 
+1
+.
+ Schematic depiction of the generation of AND-logic gated MR contrast nanoparticulate scaffolds. (A) Surface Initiated-Reversibility Addition Fragmentation Transfer (SI-RAFT) enables surface grafting 
+of 
+a 
+pDMAEMA
+ 
+brush 
+to
+ the 
+MSN
+ surface. 
+Successive modification
+ with an aminated silane (APTES), succinic anhydride, 
+AZO
+, and the chain transfer agent (CTA)
+ yields the desired particle
+s
+. (B) 
+Upon simultaneous exposure to acid and reductant, tertiary amine protonation facilitates polymer expansion, reagent access and reductive cleavage of the azo (N=N) bonds, releasing the surface tethered polymer 
+(
+degree of polymerisation, 
+D
+P 
+≈ 23)
+.
+ 
+ This, in turn, switches on diffusive water access to the MSN-pore-confined Gd-chelates. Reductant access to the azo bonds is enabled only at low 
+pH.
+ Upon meeting these specific conditions, MRI contrast is fully activated.
+In
+ 
+considering the known reductive cleavability of disulfide linkers,
+16
+ we posited that the tethering of the polymer via a reduction-labile azobenzene (AZO, N=N) linkage would engender a two-stage activation. Significantly, cleavage of the azobenzene bond is contingent upon physical access of a reductant to the linker, introducing an additional level of control beyond simple redox sensitivity (Figure 1B). Under pathological reducing conditions, such as elevated concentrations of NADPH, cytochrome P-450 activity, 
+azoreductase
+ enzymes in the liver cytoplasm, and glutathione (GSH),
+17
+ reductant access to the AZO linkage was envisaged to induce its cleavage (and removal of the water-gating polymer), thereby restoring diffusive water exchange to the MSN-internalised Gd-chelates. When the polymer scaffold is itself responsive
+,
+ we introduce AND-logic behaviour, where reductant access to the internal AZO moieties is additionally regulated.  Only under conditions where the polymer is sufficiently protonated, and expanded, to permit reductant ingress does AZO cleavage occur. This dual-trigger requirement restricts activation to microenvironments that are both acidic and reducing, enhancing pathological specificity and reducing the likelihood of false-positive contrast activation.
+pDMAEMA
+ 
+was herein selected as the responsive polymer, as its associated 
+p
+K
+a
+ (≈ 6.4) falls within a clinically useful range (5.8 - 7.0),
+18
+ relevant to the extracellular fluid of tumours and atherosclerotic lesions.
+19-21
+ 
+We have prior shown that protonation-dependant swelling and deswelling of 
+pDMAEMA
+ can modulate both water exchange and rotational freedom within polymeric architectures. 
+22
+ 
+23, 24
+ It is known that polymer-integrated azobenzene motifs can support hypoxia-responsive drug release under physiologically relevant acidic and reductive conditions associated with cancer.
+25-28
+ We have, then, combined these principles to generate 
+pDMAEMA
+–AZO–
+GdMSNs
+ that respond selectively under the clinically-relevant concurrent acidic and reductive conditions.
+29
+ Paramagnetic Gd-MSNs were functionalized at the surface and outer pores with a highly hydrophobic AZO, (initially limiting water exchange into the pores), to which the pH-responsive 
+pDMAEMA
+ shell was subsequently tethered. This architecture features a highly suppressed MRI ‘off-state’, owing to the co-operative steric and diffusional water gating effects imparted by the globular polymer cap and the hydrophobic azobenzene linker. At a pH > 
+p
+K
+a
+ of the polymer (≈ 6.4), the deprotonated 
+pDMAEMA
+ adopts a globular conformation that sterically blocks reductant (
+e.g.
+, 
+Na₂S₂O
+₄, NADPH) access to the particle surface and pores. At pH < 
+p
+K
+a
+, protonation of the polymer increases hydrophilicity, enabling an influx of reductant-carrying solvent to the inner AZO. Only under these dual-stimuli conditions does polymer cleavage occur such that water exchange between bulk and particle-internal paramagnetic is enabled; yielding a very marked enhancement in relaxivity.
+This strategy was additionally translated to hollow MSNs (HMSNs) encapsulating the clinically employed molecular contrast agent Gd-DOTA (Gadolinium (III) 1,4,7,10-tetraazacyclododecane-1,4,7,10-tetraacetate, 
+Dotarem
+®; freely diffusing, not side wall tethered). It was envisaged that the steric gating imparted by the polymer shell could be extended to regulate the release of these initially, largely MRI-silent, chelates (used in about 40% of all clinical MRI scans). The principles demonstrated herein are, of course, readily adaptable to a broad range of cargos, either in place of or alongside Gd-DOTA, offering clear potential for targeted cancer 
+theranostic
+ applications.
+30
+Results and Discussion
+Mesoporous Silica Nanoparticles
+Figure 
+2
+: 
+Relaxometric properties
+ of the 
+pDMAEMA
+-AZO-
+GdMSNs
+ in a pH 8.0 (basified with 1M NaOH) and non-reducing environment (pH 8 R-), a pH 8.0 and reducing environment (pH 8 R+, 2.0 mM Na
+2
+SO
+4
+), a pH 5.0 (acidified with 1M HCl) and non-reducing environment (pH 5 R-, HCl), and a pH 5.0 and reducing environment (pH 5 R+). All errors represent the standard deviation from a triplicate measurement. 
+The suppressed relaxivity values prior to du
+a
+l-stimuli exposure highlights th
+e synergistic effects of the AZO-
+pDMAEMA
+ coating
+.
+Figure 
+2
+: 
+Relaxometric properties
+ of the 
+pDMAEMA
+-AZO-
+GdMSNs
+ in a pH 8.0 (basified with 1M NaOH) and non-reducing environment (pH 8 R-), a pH 8.0 and reducing environment (pH 8 R+, 2.0 mM Na
+2
+SO
+4
+), a pH 5.0 (acidified with 1M HCl) and non-reducing environment (pH 5 R-, HCl), and a pH 5.0 and reducing environment (pH 5 R+). All errors represent the standard deviation from a triplicate measurement. 
+The suppressed relaxivity values prior to du
+a
+l-stimuli exposure highlights th
+e synergistic effects of the AZO-
+pDMAEMA
+ coating
+.
+GdMSNs
+ with chelates localised
+ to the interior of the pores were synthesised by a modified Stöber method previously reported by the group.
+31
+ The particles displayed a high relaxivity of 27.62 ± 0.43 mM
+-1 
+s
+-1 
+and a 
+dynamic light scattering (DLS)
+ resolved hydrodynamic size of 107.6 ± 2.6 nm with high uniformity and polydispersity (PDI < 0.1).
+32
+ Particle pore size was determined to be 3.2 
+± 0.3 nm (BJH pore size analysis, ESI 
+2
+). The particles were aminated with
+ 0.3 mol% (with respect to the silanol architecture) of (3-aminopropyl)
+triethoxysilane
+ (APTES)
+ 
+biased
+ to the inner and outer pore channels.
+30
+ Reaction of integrated amines with DOTA-NHS ester, and subsequent metalation with Gd
+3+
+ (see ESI), afforded the desired Gd
+-
+MSNs. A 
+colo
+u
+rimetric
+ assay using 
+arsenazo
+ (III) confirmed the 
+nearly undetectable presence 
+of unchelated Gd
+3+
+ adsorbed to the particles (0.1765 
+μM
+, 0.005%, ESI 1).
+ 
+Surface functionalisation with 
+the CTA, 4-cyano-4-(
+phenylcarbonothioylthio
+)
+pentanoic
+ acid (CPADB) and AZO
+ was achieved via successive coupling steps
+. The 
+GdMSN
+ surface was 
+first 
+modified post-synthetically with APTES, followed by conversion of the amines to carboxylic acids using succinic anhydride. The azobenzene linker was 
+integrated
+ via amide coupling and subsequently reacted with activated CPADB-NHS to yield CPADB–AZO–
+GdMSNs
+. DLS analyses were consistent with expectations (ESI 6)
+.
+ 
+M
+odification to the outer pore and particle surface with anionic or neutral moieties
+ (COOH and CPADB) yielded negative ζ-potentials
+ (
+COO
+-
+ and Si-O
+-
+)
+, 
+with AZO modifications
+ generating positive ζ-potentials
+ (R-NR
+’
+2
+H
++
+)
+.
+ 
+Ultraviolet-visible spectroscopy (UV-vis, ESI 4) was used to verify 
+AZO and CPADB integration
+, and to calculate the 
+associated 
+grafting densit
+ies
+ of 1.88 and 1.86 groups/nm
+2 
+of AZO and CTA, respectively (99% conversion of AZO to CPADB-AZO).
+33
+ 
+Silanols
+ reach a maximal density of approximately 4.6 per nm
+2 
+in fused silica
+;
+ with 1.86 CTA/nm
+2
+ representing a densely functionalised surface.
+34
+ The reducible CPADB–AZO silane precursor was synthesised to validate the nanoparticulate synthetic conditions. It was derived from an AZO analogue, C
+PADB, and APTES through successive amide couplings
+ (synthetic details in ESI 
+pages 4-5)
+.
+35
+Subsequent polymerisation with DMAEMA 
+yielded
+ 
+a hydrophobic
+ coating with an according
+ size increase of 19.0 ± 3.7 nm
+. Polymerisation was quantitatively
+ analysed
+ by thermogravimetric analysis (TGA, ESI 8), showing a 35% mass loss at 700°C, in line with calculations for polymer and silica mass (ESI 18).
+31
+ Attenuated total reflectance infrared spectroscopy (ATR-IR, ESI 9), quantitative NMR
+ spectroscopy
+ 
+(
+showing monomer conversion
+ over time
+, ESI 7)
+, and
+ negatively stained transmission electron microscopy (TEM, ESI 6) further verified 
+peripheral
+ surface 
+modifications
+ and polymer growth.
+ Reductive
+ 
+AZO cleavage
+ result
+ed
+ in a size decrease
+ of 31.5 ± 6.3 nm
+ 
+and the development of a
+ ζ-potential of 13.
+6 ± 1.7 mV (
+R-Ph-
+NH
+2
+/
+NH
+3
++
+)
+, 
+consistent 
+with removal of the 
+functionalised polymer coating.
+The exceptional water-gating ability of the 
+pDMAEMA
+-AZO-
+GdMSNs
+ resulted
+ in a ~85% collapse in 
+r
+1
+ compared to a native GdMSN
+.
+36
+ 
+Previous work from the group has demonstrated that a 
+pDMAEMA
+ brush alone is insufficient to 
+heavily 
+modulate
+ water exchange
+ by itself
+.
+31, 37, 38
+ 
+Only upon introduction of additional functionality can a 
+pDMAEMA
+ brush affect water exchange. The
+ azobenzene cross-linker in the present system enables this pronounced relaxivity suppression, implicating the highly hydrophobic nature of AZO as
+ integral
+. 
+The azobenzene
+ 
+moiety exhibits structural and physicochemical similarities to hydrophobic azo dyes such as aniline yellow (octanol/water partition coefficient, 
+logP
+ ≈ 4.2)
+.
+39
+ 
+Its integration here, then, dramatically reduces
+ hydration of the 
+surface and mesopore entrances, thereby further 
+suppressing water exchange
+ with exterior bulk
+. Within this architecture, the 
+pDMAEMA
+ brush serves two synergetic 
+roles 
+in 
+generating AND-logic:
+ it stabilises the hydrophobic nanoparticles in aqueous media and, when in its collapsed 
+conformation
+ 
+at pH > 
+p
+K
+a
+, 
+it 
+sterically restricts reductant access to the AZO linkage.
+The effects of 
+AZO functionalised polymer grafting density were investigated 
+by employing a parallel
+ ‘graft-to’ approach whereby a pre-synthesised and modified AZO-
+pDMAEMA
+ was coupled to the particle surface
+ to the aforementioned ‘graft-from’ (SI-RAFT) approach.
+40
+  The graft-to method typically produces lower grafting densities due to kinetic constraints associated with attaching large polymer chains to confined surfaces such as silica nanoparticles.
+41
+ 
+Consistent with this, both relaxivity suppression and switching magnitude were attenuated (ESI 12), compared to observations with the SI-RAFT particles, which were, thereafter, taken forwards as the preferred compositions for subsequent studies
+.
+Figure 
+4
+:
+ 
+The 
+r
+1
+ 
+values
+ of the 
+pMAA
+-AZO-
+GdMSNs
+ in a pH 4.5 (acidified with 1M HCl) and non-reducing environment (pH 4.5 R-), a pH 4.5 and reducing environment (pH 4.5 R+, 2.0 mM Na
+2
+SO
+4
+), a pH 6.5 (acidified with 0.1M HCl) and non-reducing environment (pH 6.5 R-), and a pH 
+6.5
+ and reducing environment (pH 
+6.5
+ R+). 
+Errors 
+are representative of
+ the standard error from linear regression of 
+[Gd] vs. 1/
+T
+1
+.
+ 
+The observed values reflect the powerful water exchange suppression of the AZO-
+pDMAEMA
+ coating, whereby 
+relaxivity
+ is restore
+d
+ upon reductive cleavage.
+Figure 
+4
+:
+ 
+The 
+r
+1
+ 
+values
+ of the 
+pMAA
+-AZO-
+GdMSNs
+ in a pH 4.5 (acidified with 1M HCl) and non-reducing environment (pH 4.5 R-), a pH 4.5 and reducing environment (pH 4.5 R+, 2.0 mM Na
+2
+SO
+4
+), a pH 6.5 (acidified with 0.1M HCl) and non-reducing environment (pH 6.5 R-), and a pH 
+6.5
+ and reducing environment (pH 
+6.5
+ R+). 
+Errors 
+are representative of
+ the standard error from linear regression of 
+[Gd] vs. 1/
+T
+1
+.
+ 
+The observed values reflect the powerful water exchange suppression of the AZO-
+pDMAEMA
+ coating, whereby 
+relaxivity
+ is restore
+d
+ upon reductive cleavage.
+Figure 3:
+ 
+A colorised phantom MRI T
+1
+ map of water, pH 8
+.0
+ R-, and pH 5
+.0
+ R+ taken at 4.7 tesla shows the correlated decreases to the T
+1
+ times (
+3020 ± 15
+, 1874
+ ±
+ 19, and 1142
+ ±
+ 4 
+ms
+, respectively). Raw MRI phantom images can be found in ESI 15.
+Figure 3:
+ 
+A colorised phantom MRI T
+1
+ map of water, pH 8
+.0
+ R-, and pH 5
+.0
+ R+ taken at 4.7 tesla shows the correlated decreases to the T
+1
+ times (
+3020 ± 15
+, 1874
+ ±
+ 19, and 1142
+ ±
+ 4 
+ms
+, respectively). Raw MRI phantom images can be found in ESI 15.
+The relaxivity of the 
+(SI-RAFT) 
+pDMAEMA
+-AZO-
+GdMSNs
+ were evaluated at both pH = 
+5.0
+ without the 
+2.0 mM sodium dithionite 
+reductant
+ (R-)
+, 
+and
+ addition to pH = 
+8.0
+ with
+ 
+reductant (R+)
+, to
+ probe the relationship between polymer conformation, 
+steric gating of reductants
+, and water 
+exchange
+ into the mesopores
+.
+42
+ 
+The 
+particles
+ exhibited clear AND-logic behaviour: modest relaxivity enhancements of approximately 25% and 50% were observed in response to acidic and reducing stimuli alone, respectively
+ (Figure 2, pH 5.0 R- and pH 8.0 R+)
+.
+ 
+The larger relaxivity increase observed upon exposure to reductant alone (
+Δ
+r
+₁ = 3.36 ± 2.10 mM⁻¹ s⁻¹; 50%) suggests that a fraction of azobenzene linkers remains accessible to the reductant even when 
+pDMAEMA
+ adopts a collapsed globular conformation under basic conditions (i.e., at pH ≈ 8.0)
+43
+ 
+Exposure to 
+pH 5.0 and
+ 2.0 mM Na
+2
+S
+2
+O
+4
+ 
+simultaneously results in a 
+very pronounced
+ (238%) increase in longitudinal relaxivity (Figure 3). 
+The persistence of this response following repeated
+ solvent washing
+ indicates negligible re-adsorption of cleaved polymer fragments
+ (ESI 6)
+.
+ Removal of the polymer coating 
+under these conditions
+ was confirmed by ¹H NMR 
+spectroscopy
+ of the residue collected from the supernatant (ESI 13), 
+and accompanying size and ζ-potential 
+measurements confirm the presence of
+ 
+aniline (
+logP
+ = 0.9), 
+and
+ its 
+protonated 
+form
+ on the particle surface
+. 
+The concurrent conditions required
+ to facilitate gate removal were further confirmed by analyses with a
+ 4.7 T
+ (298 K)
+ 
+pre-
+clinical MRI scanner
+. 
+Resolved phantom images
+ (Figure 
+3
+, 
+raw images 
+ESI 
+15
+) showed 
+marked
+ and predictable differences in image contrast
+ (ca. 
+1 mg mL
+-1
+) in images generated from a 30-minute scan. 
+Exposure to concurrent stimuli yielded an increase 
+to
+ 
+1/
+T
+1
+ 
+of 58.3%, 
+in line with the 63.8% increase measured via NMR
+ at 1.41 T
+.
+To further demonstrate the generality of this approach and to directly probe the role of polymer hydration and its influence on reductant accessibility in the observed gating behaviour, 
+poly(
+methacrylic acid) (
+pMAA
+) was employed as a comparative 
+responsive polymeric coating
+ using an identical azobenzene-based tethering strategy.
+ 
+pMAA
+ is widely used in pH-responsive delivery systems owing to its physiologically relevant 
+p
+K
+ₐ
+ (5.2)
+.
+44, 45
+ In its deprotonated form, 
+pMAA
+ exhibits strong hydrogen-bonding interactions with water
+.
+46
+ 
+Despite this intrinsically hydrophilic character, low relaxivity values (r₁ ≈ 9 mM⁻¹ s⁻¹) 
+were observed 
+when the particle was exposed to either base or reductant alone (
+AND-logic conditions not met)
+, highlighting the 
+importance of the
+ hydrophobic azobenzene 
+gate
+ at the particle surface
+.
+ 
+Upon concurrent base and reductant exposure, a
+ 
+significant switch (
+Δ
+r
+₁
+ 
+= 
+162
+%) 
+in relaxivity 
+was observed
+, consistent with cleavage of AZO and restoration of water exchange
+.
+ 
+It is worth noting that
+ the r₁ value at pH 6.5 (10.36 ± 0.14 mM⁻¹ s⁻¹)
+, when the 
+pMAA
+ is in the extended conformation
+ 
+is
+ markedly lower than that of a 
+pMAA
+–
+GdMSN
+ lacking azobenzene cross-
+linking previously reported by the group (r₁ ≈ 49 mM⁻¹ s⁻¹ at 1.41 T)
+.
+ 
+This, again, highlights the pivotal role of the internal hydrophobic AZO gate. 
+Hollow Mesoporous Silica Nanoparticles
+Hollow mesoporous silica nanoparticles
+ (HMSNs)
+ 
+possessing a large internal void suitable for encapsulation of molecular contrast agents were synthesised to evaluate the efficacy of the polymer coating in 
+gating paramagnetic
+ cargo release
+ (as opposed to molecular water flux)
+.
+47, 48
+ 
+The substantial internal volume of these particles facilitates efficient loading of a wide range of cargos
+, with potential broad applications.
+49
+ 
+HMSNs were prepared using an established core–shell selective etching strategy.
+50
+ Briefly, solid silica cores were first generated (see ESI
+ 1
+.3.1
+ for synthetic details), followed by deposition of a mesoporous silica shell using the modified Stöber method described above. Selective removal of the solid core was then achieved through mild alkaline etching (ESI
+ 1
+.3.1
+), and extraction of the surfactant template was performed under reflux in acidified ethanol (1:30 v/v 
+HCl:EtOH
+), yielding the desired hollow architectu
+re. 
+(ESI 13)
+.
+ 
+The resulting HMSNs 
+possess
+ed
+ an average hydrodynamic size of 151.1
+0
+ ± 1.35 nm 
+Figure 
+5
+: 
+The surface chemistry of the synthesised 
+pDMAEMA
+-AZO-HMSNs loaded with Gd-DOTA. In either acidic or reducing conditions alone, the bound polymer restricts the diffusion of both water and Gd-DOTA. Upon reductive cleavage, water can diffuse into the HMSN interior, and Gd-DOTA can diffuse out. This drastically increases the water pool that is accessible to the chelates, resulting in a large increase to relaxivity.
+Figure 
+5
+: 
+The surface chemistry of the synthesised 
+pDMAEMA
+-AZO-HMSNs loaded with Gd-DOTA. In either acidic or reducing conditions alone, the bound polymer restricts the diffusion of both water and Gd-DOTA. Upon reductive cleavage, water can diffuse into the HMSN interior, and Gd-DOTA can diffuse out. This drastically increases the water pool that is accessible to the chelates, resulting in a large increase to relaxivity.
+Figure 
+6
+: 
+Relaxivity assessments of the synthesised HMSNs doped with Gd-DOTA at 1.41
+ 
+T and 298
+ 
+K
+ 
+in a pH 8.0 (basified with 1M NaOH) and non-reducing environment (pH 8 R-), a pH 8.0 and reducing environment (pH 8.0 R+, 2.0 mM Na
+2
+SO
+4
+), a pH 5.0 (acidified with 1M HCl) and non-reducing environment (pH 5.0 R-, HCl), and a pH 5.0 and reducing environment (pH 5.0 R+)
+. Longitudinal relaxivity values demonstrated the logic-gating effect. 
+All errors represent the standard deviation from a triplicate measurement. 
+The stable and suppressed relaxivity values prior to concurrent stimuli exposure demonstrate the effect logic-gating and effects of a heavily restricted internal water pool.
+Figure 
+6
+: 
+Relaxivity assessments of the synthesised HMSNs doped with Gd-DOTA at 1.41
+ 
+T and 298
+ 
+K
+ 
+in a pH 8.0 (basified with 1M NaOH) and non-reducing environment (pH 8 R-), a pH 8.0 and reducing environment (pH 8.0 R+, 2.0 mM Na
+2
+SO
+4
+), a pH 5.0 (acidified with 1M HCl) and non-reducing environment (pH 5.0 R-, HCl), and a pH 5.0 and reducing environment (pH 5.0 R+)
+. Longitudinal relaxivity values demonstrated the logic-gating effect. 
+All errors represent the standard deviation from a triplicate measurement. 
+The stable and suppressed relaxivity values prior to concurrent stimuli exposure demonstrate the effect logic-gating and effects of a heavily restricted internal water pool.
+and ζ-potential of -38.8
+2
+ ± 0.37 mV, in line with previous reports from literature, with low polydispersity (PDI = 0.13).
+51
+ TEM provided direct visualization of the expected morphology, clearly distinguishing the electron-dense porous silica shell from the low-contrast hollow interior (ESI 14).
+Surface functionalisation with CPADB–AZO was 
+carried out using identical methods to those employed for the solid 
+GdMSNs
+. The resulting CPADB–AZO–HMSNs were subsequently loaded with Gd-DOTA by incubation in a 30 mM Gd-DOTA DMF/water solution prior to SI-RAFT polymerisation of DMAEMA (ESI
+ 1.3.1
+)
+. 
+External Gd-DOTA was removed with successive washings with
+ 
+solvents that retained the collapsed conformation of 
+pDMAEMA
+. 
+DLS revealed a hydrodynamic diameter and ζ -potential consistent with 
+pDMAEMA
+ grafting (225.3
+ ± 12.1
+ nm, 35.4
+ ± 
+4.7
+ mV), while TGA showed 20.5% mass loss at 700°C
+ (
+without Gd-DOTA loading
+)
+, reflective of the increased confinement of radical species in close proximity
+.
+52
+ 
+ICP-MS measurements of the supernatant of a 1 mg mL-1 suspension
+ over time showed negligible cargo release,
+ 
+prior to particle
+ exposure to triggers
+ (
+see below and 
+ESI 16).
+ 
+Figure 
+7
+:
+ 
+A 
+colorised 
+T
+1
+ map of the samples taken at 4.7 T and 298 K is in agreement with the observed 
+relaxivities
+ (
+T
+1
+ times are 
+3020 ± 15
+, 2740
+ ±
+ 10, and 2426
+ ±
+ 11 
+ms
+, respectively). Raw phantom MRI images are available in ESI 15.
+Figure 
+7
+:
+ 
+A 
+colorised 
+T
+1
+ map of the samples taken at 4.7 T and 298 K is in agreement with the observed 
+relaxivities
+ (
+T
+1
+ times are 
+3020 ± 15
+, 2740
+ ±
+ 10, and 2426
+ ±
+ 11 
+ms
+, respectively). Raw phantom MRI images are available in ESI 15.
+The 
+pDMAEMA
+-AZO-HMSNs exhibited strong 
+relaxivity
+ suppression (
+r
+₁ = 1.05 ± 0.0
+2
+ mM⁻¹s⁻¹) compared to free Gd-
+DOTA (
+r
+₁ = 3.8 mM⁻¹s⁻¹)
+ at 1.41 T and 298 K
+, 
+attributed to confinement of a relatively small internal water pool 
+with
+ a 
+large quantity of encapsulated contrast agent
+ (1.0
+7
+ * 10
+8
+ water molecules
+ vs 
+5.51
+ * 10
+4
+ Gd-DOTA in an 
+ideal spherical 
+HMSN 
+interior of radius 45 nm
+)
+, analogous to 
+observations in previously reported liposomal contrast agents
+.
+53
+ 
+Under these conditions
+, 
+a single Gd-DOTA can interact with 2.08 * 
+10
+6
+ water molecules per second in the inner sphere
+ (
+τ
+M
+ = 
+480 ns
+4
+)
+, 
+or
+ 1.15 * 10
+11
+ water m
+olecules per
+ 
+second for the paramagnetic cargo as a whole; 3 magnitudes more than the quantity of water available within the cavity. Since practically all local water protons will, then, be relaxed between RF pulses (2 seconds), relaxivity/contrast generation is initially highly suppressed.
+As 
+observed in the solid MSN analogue
+, 
+exposure to either reductive
+ (2 mM Na
+2
+S
+2
+O
+4
+)
+ or mildly acidic conditions
+ (pH 
+5.0)
+ alone maintained suppression of both water diffusion and cargo release
+. 
+Longitudinal relaxivity assessments exhibited significant (>200%) change only on concurrent exposure to both stimuli
+. 
+The AND logic gating of paramagnetic chelate release (~90% of the payload, 
+2.62
+ * 10
+16
+ Gd-DOTA per mL
+) was confirmed by ICP analyses of the supernatant
+ 
+(ESI 16). Phantom images captured using a 4.7 T clinical MRI scanner at 298 K (Figure 
+7
+, ESI 15) mirrored results collected via NMR measurements
+Despite its widespread clinical use, the standard administration of Gd-DOTA results in its systemic distribution
+.
+54
+ 
+Its silencing and environmentally triggered release (potentially concurrently with a high payload of therapeutic) is both novel and of value on considering derived diagnostic–therapeutic (
+theranostic
+) platforms
+.
+Conclusions
+Responsive polymer coatings provide a versatile means to customise inorganic nanoparticle frameworks through stimulus-driven modulation of peripheral 
+hydrophilicity
+. The distinct conformations adopted by such polymers impart steric control over the ingress and release of small molecules within mesoporous architectures. Applying these principles, the AND-logic gated 
+pDMAEMA
+/
+pMAA
+–AZO–
+GdMSNs
+ reported herein exhibit exceptionally large 
+relaxivity
+ switching (
+Δ
+r
+₁ > 200%), while maintaining minimal off-target activation (<50% response to a single stimulus). 
+This design 
+could enable
+ disease-specific imaging while minimising off-target activation, a significant advance over previous single-stimulus systems.
+9
+ 
+The sequential and cooperative responses of the peripheral pH-responsive polymer and the reductively cleavable azobenzene linkage produce the observed large-amplitude relaxivity changes, aided by the strongly suppressed initial “off-state.” 
+Future studies could explore alternative cross-linkers (e.g., light, oxidation, or enzyme sensitive motifs) and expanded responsive polymer libraries 
+to enable targeting of 
+a larger variety of disease microenvironments
+. Such developments would further enhance the modularity of this platform for tailored diagnostic applications.
+Author contributions
+J.P.S. 
+synthesised all particles and 
+performed data acquisition
+.
+ C.M.E. collected MRI images and assisted with experimental design.
+ A.M.D. 
+contributed to experimental design and theory.
+ J.J.D. conceptualised and designed the project. All authors contributed to the writing of the manuscript. 
+Conflicts of interest
+There are no conflicts to declare.
+Data availability
+All supporting data is available in the associated electronic supplementary information.
+Acknowledgements
+We thank Lillian Leutloff for performing the transmission electron microscopy used in this report
+,
+ 
+Robert Jacobs for performing the nitrogen adsorption measurements
+, 
+an
+d Chris Ball for help with the phantom MRI imaging.
+References
+References:
+1.
+E. J. R. van Beek, C. Kuhl, Y. Anzai, P. Desmond, R. L. Ehman, Q. Gong, G. Gold, V. Gulani, M. Hall-Craggs, T. Leiner, C. C. T. Lim, J. G. Pipe, S. Reeder, C. Reinhold, M. Smits, D. K. Sodickson, C. Tempany, H. A. Vargas and M. Wang, 
+J Magn Reson Imaging
+, 2019, 
+49
+, e14–e25.
+2.
+F. L. Goerner and G. D. Clarke, 
+Med Phys
+, 2011, 
+38
+, 5049–5057.
+3.
+H. Li and T. J. Meade, 
+J Am Chem Soc
+, 2019, 
+141
+, 17025–17041.
+4.
+F. Carniato, L. Tei, M. Cossi, L. Marchese and M. Botta, 
+Chemistry – A European Journal
+, 2010, 
+16
+, 10727–10734.
+5.
+K. M. L. Taylor, J. S. Kim, W. J. Rieter, H. An, W. Lin and W. Lin, 
+Journal of the American Chemical Society
+, 2008, 
+130
+, 2154–2155.
+6.
+D. Yuan, C. M. Ellis and J. J. Davis, 
+Journal
+, 2020, 
+13
+.
+7.
+C. M. Ellis, J. Pellico and J. J. Davis, 
+Journal
+, 2019, 
+12
+.
+8.
+C. M. Ellis, D. Yuan, F. E. Mózes, J. J. Miller and J. J. Davis, 
+Chemical Communications
+, 2023, 
+59
+, 1605–1608.
+9.
+S. Fu, Z. Cai and H. Ai, 
+Adv Healthc Mater
+, 2021, 
+10
+, e2001091.
+10.
+N. Bloembergen and L. O. Morgan, 
+The Journal of Chemical Physics
+, 1961, 
+34
+, 842–850.
+11.
+J. Pellico, C. M. Ellis, J. Miller and J. J. Davis, 
+Chemical Communications
+, 2019, 
+55
+, 8540–8543.
+12.
+X. Zhang, X. Min, C. Li, I. J. Benjamin, B. Qian, X. Zhang, Z. Ding, X. Gao, Y. Yao, Y. Ma, Y. Cheng and L. Liu, 
+Hypertension
+, 2010, 
+55
+, 1412–1417.
+13.
+M. Ge, T. Papagiannakopoulos and L. Bar-Peled, 
+Trends in Cancer
+, 2024, 
+10
+, 103–112.
+14.
+Q. N. Do, J. S. Ratnakar, Z. Kovács and A. D. Sherry, 
+ChemMedChem
+, 2014, 
+9
+, 1116–1129.
+15.
+C. Nwasike, E. Purr, E. Yoo, J. S. Nagi and A. L. Doiron, 
+Journal
+, 2021, 
+14
+, 69.
+16.
+J. Wu, L. Zhao, X. Xu, N. Bertrand, W. Choi, II, B. Yameen, J. Shi, V. Shah, M. Mulvale, J. L. MacLean and O. C. Farokhzad, 
+Angewandte Chemie International Edition
+, 2015, 
+54
+, 9218–9223.
+17.
+S. Zbaida, C. F. Brewer and W. G. Levine, 
+Drug Metabolism and Disposition
+, 1994, 
+22
+, 412–418.
+18.
+A. J. Thistlethwaite, D. B. Leeper, D. J. Moylan and R. E. Nerlinger, 
+International Journal of Radiation Oncology*Biology*Physics
+, 1985, 
+11
+, 1647–1652.
+19.
+L. Besnard, M. Protat, F. Malloggi, J. Daillant, F. Cousin, N. Pantoustier, P. Guenoun and P. Perrin, 
+Soft Matter
+, 2014, 
+10
+, 7073–7087.
+20.
+X. Zhang, Y. Lin and R. J. Gillies, 
+J Nucl Med
+, 2010, 
+51
+, 1167–1170.
+21.
+M. Lee-Rueckert, J. Lappalainen, H. Leinonen, R. Plihtari, T. Nordström, K. Åkerman, K. Öörni and P. T. Kovanen, 
+Atherosclerosis
+, 2020, 
+312
+, 1–7.
+22.
+H. Wu, L. Tang, L. An, X. Wang, H. Zhang, J. Shi and S. Yang, 
+Reactive and Functional Polymers
+, 2012, 
+72
+, 329–336.
+23.
+K. Wang, H. Peng, K. J. Thurecht, S. Puttick and A. K. Whittaker, 
+Polymer Chemistry
+, 2013, 
+4
+, 4480–4489.
+24.
+L. Li, C. Zhang, R. Zhang, Z. Xu, Z. Xu and A. K. Whittaker, 
+ACS Applied Nano Materials
+, 2018, 
+1
+, 5027–5034.
+25.
+T. Eom, W. Yoo, S. Kim and A. Khan, 
+Biomaterials
+, 2018, 
+185
+, 333–347.
+26.
+S. Kanwal, M. Naveed, A. Arshad, A. Arshad, F. Firdous, A. Faisal and B. Yameen, 
+Bioconjugate Chemistry
+, 2021, 
+32
+, 2516–2529.
+27.
+S. J. Sigg, V. Postupalenko, J. T. Duskey, C. G. Palivan and W. Meier, 
+Biomacromolecules
+, 2016, 
+17
+, 935–945.
+28.
+S. J. Sigg, F. Santini, A. Najer, P. U. Richard, W. P. Meier and C. G. Palivan, 
+Chemical Communications
+, 2016, 
+52
+, 9937–9940.
+29.
+N. Piasentin, E. Milotti and R. Chignola, 
+Scientific Reports
+, 2020, 
+10
+, 13613.
+30.
+H. Guo, X. Zhao, Y. Duan and J. Shi, 
+Colloids and Surfaces B: Biointerfaces
+, 2025, 
+249
+, 114534.
+31.
+D. Yuan, C. M. Ellis, F. E. Mózes and J. J. Davis, 
+Chemical Communications
+, 2023, 
+59
+, 6008–6011.
+32.
+J. J. Davis, W. Y. Huang and G. L. Davies, 
+J Mater Chem
+, 2012, 
+22
+, 22848–22850.
+33.
+K. Skrabania, A. Miasnikova, A. M. Bivigou-Koumba, D. Zehm and A. Laschewsky, 
+Polymer Chemistry
+, 2011, 
+2
+, 2074–2083.
+34.
+T. G. Avval, S. Průša, C. V. Cushman, G. T. Hodges, S. Fearn, S. H. Kim, J. Čechal, E. Vaníčková, P. Bábík, T. Šikola, H. H. Brongersma and M. R. Linford, 
+Applied Surface Science
+, 2023, 
+607
+, 154551.
+35.
+M. Li, M. Fromel, D. Ranaweera, S. Rocha, C. Boyer and C. W. Pester, 
+ACS Macro Letters
+, 2019, 
+8
+, 374–380.
+36.
+L. Wu, U. Glebe and A. Böker, 
+Polymer Chemistry
+, 2015, 
+6
+, 5143–5184.
+37.
+S. H. Min, S. K. Kwak and B.-S. Kim, 
+Soft Matter
+, 2015, 
+11
+, 2423–2433.
+38.
+S. Sanjuan, P. Perrin, N. Pantoustier and Y. Tran, 
+Langmuir
+, 2007, 
+23
+, 5769–5778.
+39.
+O. O. Wahab, O. L. O., G. K. K. and P. P. and Govender, 
+Molecular Physics
+, 2020, 
+118
+, e1626508.
+40.
+S. Wang, Z. Wang, J. Li, L. Li and W. Hu, 
+Materials Chemistry Frontiers
+, 2020, 
+4
+, 692–714.
+41.
+P. Purohit, A. Bhatt, R. K. Mittal, M. H. Abdellattif and T. A. Farghaly, 
+Front Bioeng Biotechnol
+, 2022, 
+10
+, 1044927.
+42.
+L. Salminen, E. Karjalainen, V. Aseyev and H. Tenhu, 
+Langmuir
+, 2022, 
+38
+, 5135–5148.
+43.
+J. C. Foster, S. C. Radzinski and J. B. Matson, 
+Journal of Polymer Science Part A: Polymer Chemistry
+, 2017, 
+55
+, 2865–2876.
+44.
+P. Yang, D. Li, S. Jin, J. Ding, J. Guo, W. Shi and C. Wang, 
+Biomaterials
+, 2014, 
+35
+, 2079–2088.
+45.
+B. Tian, S. Liu, W. Lu, L. Jin, Q. Li, Y. Shi, C. Li, Z. Wang and Y. Du, 
+Sci Rep
+, 2016, 
+6
+, 21335.
+46.
+S.-P. Ju, W.-J. Lee, C.-I. Huang, W.-Z. Cheng and Y.-T. Chung, 
+The Journal of Chemical Physics
+, 2007, 
+126
+, 224901.
+47.
+N.-T. Nguyen-Thi, L. P. Pham Tran, N. T. Le, M.-T. Cao, T.-N. Tran, N. T. Nguyen, C. H. Nguyen, D.-H. Nguyen, V. T. Than, Q. T. Le and N. Q. Trung, 
+Journal
+, 2019, 
+7
+.
+48.
+W. Fan, N. Lu, Z. Shen, W. Tang, B. Shen, Z. Cui, L. Shan, Z. Yang, Z. Wang, O. Jacobson, Z. Zhou, Y. Liu, P. Hu, W. Yang, J. Song, Y. Zhang, L. Zhang, N. M. Khashab, M. A. Aronova, G. Lu and X. Chen, 
+Nature Communications
+, 2019, 
+10
+, 1241.
+49.
+Y. Li, N. Li, W. Pan, Z. Yu, L. Yang and B. Tang, 
+ACS Applied Materials & Interfaces
+, 2017, 
+9
+, 2123–2129.
+50.
+Z. U. Rahman, N. Wei, Z. Li, W. Sun and D. Wang, 
+New Journal of Chemistry
+, 2017, 
+41
+, 14122–14129.
+51.
+T. N. T. Nguyen, N. T. T. Le, N. H. Nguyen, B. T. K. Ly, T. D. Nguyen and D. H. Nguyen, 
+Microporous and Mesoporous Materials
+, 2020, 
+309
+, 110543.
+52.
+T. Xue, Y. Wei, C. Yu, Z. Zhou and F. Zhang, 
+Chemical Papers
+, 2023, 
+77
+, 3713–3726.
+53.
+A. M. Duncan, C. M. Ellis, H. Levingston, A. Kerckhoffs, F. E. Mózes, M. J. Langton and J. J. Davis, 
+Chem Sci
+, 2024, 
+15
+, 13937–13941.
+54.
+S. Aime and P. Caravan, 
+J Magn Reson Imaging
+, 2009, 
+30
+, 1259–1267.
